@@ -45,7 +45,7 @@ function refreshBookingPages(id: string) {
  * This is what "delete" was being used for. The booking, its payments and its
  * history stay; the state machine stamps cancelled_at and the reason, and
  * finalizeFromWebhook will no longer push it to Hotsoft. The room in Hotsoft and
- * the money in Easebuzz are not touched — there is no cancel API from Datamate,
+ * the money at the payment gateway are not touched — there is no cancel API from Datamate,
  * and refunds are the hotel's call under its refund policy — so the admin UI
  * says both must be done by hand.
  */
@@ -76,7 +76,7 @@ export async function cancelBookingAction(id: string, reason: string) {
     return { success: true };
 }
 
-/** Record that the payment was refunded by hand in Easebuzz. */
+/** Record that the payment was refunded by hand at its gateway. */
 export async function markRefundedAction(id: string, note: string) {
     const admin = await requireAdminAction();
 

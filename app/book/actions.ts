@@ -1,7 +1,7 @@
 'use server';
 
 import { BookingService } from '@/lib/services/booking-service';
-import { activeGateway, initiateGatewayPayment, newOrderId } from '@/lib/services/payment-gateway';
+import { initiateGatewayPayment, isGatewayConfigured, newOrderId, parseGateway } from '@/lib/services/payment-gateway';
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { cookies, headers } from 'next/headers';
@@ -931,12 +931,12 @@ export async function removeSessionRoomSelection(roomTypeId: string) {
 }
 
 /**
- * Easebuzz payment initiation:
+ * Payment initiation, on the gateway the guest picked:
  * 1. Creates pending booking in DB
- * 2. Calls Easebuzz server-side API to get an access_key
+ * 2. Calls that gateway's server-side API
  * 3. Returns the pay URL — frontend just does window.location = payUrl
  */
-export async function initiateEasebuzzPaymentAction(): Promise<{
+export async function initiatePaymentAction(choice: string): Promise<{
     success: boolean;
     error?: string;
     payUrl?: string;
@@ -945,8 +945,14 @@ export async function initiateEasebuzzPaymentAction(): Promise<{
     if (!sessionId) return { success: false, error: 'Session expired. Please search again.' };
 
     const ip = (await headers()).get('x-forwarded-for') || 'unknown';
-    const limit = await RateLimiter.check(ip, 'initiateEasebuzzPaymentAction');
+    const limit = await RateLimiter.check(ip, 'initiatePaymentAction');
     if (!limit.allowed) return { success: false, error: 'Too many attempts. Please try again.' };
+
+    // Refuse an unusable choice before a booking or payment row exists.
+    const gateway = parseGateway(choice);
+    if (!gateway || !isGatewayConfigured(gateway)) {
+        return { success: false, error: 'That payment option is not available right now. Please use the other one.' };
+    }
 
     // Claim the session for payment. This UPDATE is the lock: a double-click or a
     // second tab finds step already 'payment' and gets no row back. Without it
@@ -991,7 +997,6 @@ export async function initiateEasebuzzPaymentAction(): Promise<{
         }
 
         // Create the pending booking record in DB
-        const gateway = activeGateway();
         const txnId = gateway === 'hdfc' ? newOrderId(gateway) : `OL-${Date.now()}`;
         const booking = await bookingService.finalizeSession(sessionId, {
             method: gateway,
@@ -1017,6 +1022,7 @@ export async function initiateEasebuzzPaymentAction(): Promise<{
             email: guestDetails.email,
             phone: guestDetails.phone || '',
             baseUrl,
+            gateway,
         });
 
         // Clean up session cookie
@@ -1026,7 +1032,7 @@ export async function initiateEasebuzzPaymentAction(): Promise<{
         // the order (its UAT simulator does). Remember which order this browser
         // just started so the return route can still find it. It only names the
         // order; the outcome always comes from the Order Status API.
-        if (activeGateway() === 'hdfc') {
+        if (gateway === 'hdfc') {
             (await cookies()).set('hdfc_last_order', txnId, {
                 httpOnly: true,
                 secure: true,
@@ -1039,7 +1045,7 @@ export async function initiateEasebuzzPaymentAction(): Promise<{
         return { success: true, payUrl };
     } catch (error: unknown) {
         const message = error instanceof Error ? error.message : 'Payment initiation failed.';
-        console.error('Easebuzz payment initiation failed:', message);
+        console.error(`${gateway} payment initiation failed:`, message);
         await releaseClaim();
         return { success: false, error: message };
     }

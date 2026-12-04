@@ -4,8 +4,8 @@ import { normaliseGatewayStatus, type GatewayOutcome } from '@/lib/services/ease
 import { HdfcService, normaliseHdfcStatus } from '@/lib/services/hdfc';
 
 /**
- * Which payment gateway new bookings go through. Easebuzz stays the default so
- * deploying this changes nothing until PAYMENT_GATEWAY=hdfc is set.
+ * Room checkout lets the guest pick the gateway. PAYMENT_GATEWAY sets the one
+ * used where there is no choice (the 31st night page); Easebuzz if unset.
  *
  * Existing pending payments keep settling with the gateway they were created
  * on: the payment row's `paymentMethod` says which (see lookupGatewayStatus).
@@ -18,6 +18,16 @@ export function activeGateway(): GatewayName {
 
 export function isGatewayConfigured(gateway: GatewayName = activeGateway()): boolean {
     return gateway === 'hdfc' ? HdfcService.isConfigured : EasebuzzService.isConfigured;
+}
+
+/** A gateway name sent by the browser, or null if it is not one we have. */
+export function parseGateway(value: unknown): GatewayName | null {
+    return value === 'hdfc' || value === 'easebuzz' ? value : null;
+}
+
+/** Which gateway took a payment, for staff. Anything not HDFC's came through Easebuzz. */
+export function gatewayLabel(paymentMethod: string | null | undefined): 'HDFC' | 'Easebuzz' {
+    return /^hdfc/i.test(paymentMethod || '') ? 'HDFC' : 'Easebuzz';
 }
 
 /** The path the gateway sends the guest back to. */
@@ -44,8 +54,10 @@ export async function initiateGatewayPayment(params: {
     email: string;
     phone: string;
     baseUrl: string;
+    /** The guest's choice at checkout; the configured default when omitted. */
+    gateway?: GatewayName;
 }): Promise<{ payUrl: string }> {
-    const gateway = activeGateway();
+    const { gateway = activeGateway(), ...payment } = params;
     // HDFC's browser return can arrive without any params we can read, so the
     // order id rides on the return URL itself. It only names the order; the
     // result still comes from the Order Status API.
@@ -57,10 +69,10 @@ export async function initiateGatewayPayment(params: {
     const phone = params.phone.replace(/\D/g, '').slice(-10);
 
     if (gateway === 'hdfc') {
-        const { payUrl } = await HdfcService.createSession({ ...params, phone, returnUrl });
+        const { payUrl } = await HdfcService.createSession({ ...payment, phone, returnUrl });
         return { payUrl };
     }
-    const { payUrl } = await EasebuzzService.initiatePayment({ ...params, phone, returnUrl });
+    const { payUrl } = await EasebuzzService.initiatePayment({ ...payment, phone, returnUrl });
     return { payUrl };
 }
 

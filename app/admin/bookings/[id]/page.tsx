@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { ArrowLeft, CheckCircle2, Clock, XCircle, AlertTriangle, RotateCcw } from 'lucide-react';
 import { requireSection } from '@/lib/admin/guard';
 import { calculateAddOnTax } from '@/lib/services/tax';
+import { gatewayLabel } from '@/lib/services/payment-gateway';
 import { canCancel, canMarkRefunded } from '@/lib/services/booking-admin-rules';
 import { BookingAdminActions } from './BookingAdminActions';
 
@@ -113,6 +114,9 @@ export default async function BookingDetailPage({ params }: PageProps) {
     };
     const showCancel = access.isAdmin && canCancel(adminRules);
     const showMarkRefunded = access.isAdmin && canMarkRefunded(adminRules);
+    // Refunds are made by hand, in whichever gateway took the money.
+    const paidPayment = paymentRows.find((p) => p.status === 'success');
+    const paidVia = paidPayment ? gatewayLabel(paidPayment.paymentMethod) : null;
     
     // The rate on the line is what this booking was charged; the add-on's own
     // rate is only a fallback for lines taken before the line carried one.
@@ -152,13 +156,14 @@ export default async function BookingDetailPage({ params }: PageProps) {
                     bookingNumber={booking.bookingNumber}
                     canCancel={showCancel}
                     canMarkRefunded={showMarkRefunded}
+                    paidVia={paidVia}
                 />
             </div>
             {booking.status === 'cancelled' && (
                 <div className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-900">
                     Cancelled{booking.cancelledAt ? ` on ${formatDateTime(booking.cancelledAt)}` : ''}
                     {booking.cancellationReason ? ` — ${booking.cancellationReason}` : ''}.
-                    {booking.paymentStatus !== 'refunded' && ' Refund in Easebuzz and cancel the room in Hotsoft by hand, then mark it refunded here.'}
+                    {booking.paymentStatus !== 'refunded' && ` Refund in ${paidVia ?? 'the payment gateway'} and cancel the room in Hotsoft by hand, then mark it refunded here.`}
                 </div>
             )}
 
@@ -300,6 +305,7 @@ export default async function BookingDetailPage({ params }: PageProps) {
                             <div key={p.id} className="px-6 py-4 flex items-center gap-6 flex-wrap">
                                 <div className="flex-1 min-w-0">
                                     <p className="text-sm font-medium text-gray-900 capitalize">{p.paymentMethod?.replace('_', ' ') || 'Payment'}</p>
+                                    <p className="text-xs font-semibold text-gray-500 mt-0.5">via {gatewayLabel(p.paymentMethod)}</p>
                                     {(p.easebuzzOrderId || p.easebuzzTransactionId) && (
                                         <p className="text-xs font-mono text-gray-400 mt-0.5 truncate">{p.easebuzzOrderId || p.easebuzzTransactionId}</p>
                                     )}

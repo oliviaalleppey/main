@@ -1,23 +1,32 @@
 'use client';
 
 import { Button } from '@/components/ui/button';
-import { initiateEasebuzzPaymentAction } from '@/app/book/actions';
+import { initiatePaymentAction } from '@/app/book/actions';
 import { useState, useTransition } from 'react';
 import { Loader2, CreditCard, Lock, ShieldCheck, CircleCheck, BadgeCheck } from 'lucide-react';
 
-// The amount is shown in the order summary; the button just says Pay Now.
+const GATEWAYS = [
+    { id: 'hdfc', label: 'Pay via HDFC' },
+    { id: 'easebuzz', label: 'Pay via Easebuzz' },
+] as const;
+
+type Gateway = (typeof GATEWAYS)[number]['id'];
+
+// The amount is shown in the order summary; the buttons only pick the gateway.
 export function CheckoutForm(_props: { amount: number }) {
     const [isPending, startTransition] = useTransition();
     const [acceptedTerms, setAcceptedTerms] = useState(false);
     const [error, setError] = useState<string | null>(null);
+    const [chosen, setChosen] = useState<Gateway | null>(null);
 
 
-    const handlePayment = () => {
+    const handlePayment = (gateway: Gateway) => {
         if (!acceptedTerms) return;
         setError(null);
+        setChosen(gateway);
 
         startTransition(async () => {
-            const result = await initiateEasebuzzPaymentAction();
+            const result = await initiatePaymentAction(gateway);
 
             if (!result.success || !result.payUrl) {
                 setError(result.error || 'Failed to initiate payment. Please try again.');
@@ -85,14 +94,19 @@ export function CheckoutForm(_props: { amount: number }) {
                 </span>
             </label>
 
-            <Button
-                onClick={handlePayment}
-                disabled={isPending || !acceptedTerms}
-                className="w-full rounded-xl bg-[var(--brand-primary)] text-white py-3 md:py-4 text-sm font-semibold hover:bg-[var(--brand-primary-dark)] transition-colors shadow-lg shadow-[var(--brand-primary)]/20"
-            >
-                {isPending ? <Loader2 className="w-5 h-5 animate-spin mr-2" /> : null}
-                {!isPending ? 'Pay Now' : 'Redirecting to Payment...'}
-            </Button>
+            <div className="grid gap-2 sm:grid-cols-2">
+                {GATEWAYS.map(({ id, label }) => (
+                    <Button
+                        key={id}
+                        onClick={() => handlePayment(id)}
+                        disabled={isPending || !acceptedTerms}
+                        className="w-full rounded-xl bg-[var(--brand-primary)] text-white py-3 md:py-4 text-sm font-semibold hover:bg-[var(--brand-primary-dark)] transition-colors shadow-lg shadow-[var(--brand-primary)]/20"
+                    >
+                        {isPending && chosen === id ? <Loader2 className="w-5 h-5 animate-spin mr-2" /> : null}
+                        {isPending && chosen === id ? 'Redirecting...' : label}
+                    </Button>
+                ))}
+            </div>
 
         </div>
     );

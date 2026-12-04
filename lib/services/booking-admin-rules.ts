@@ -35,7 +35,7 @@ export function canCancel(booking: BookingForAdmin): boolean {
 }
 
 /**
- * Recording a refund made by hand in Easebuzz. A cancelled booking, or one that
+ * Recording a refund made by hand at the gateway. A cancelled booking, or one that
  * failed after payment (Hotsoft rejected it), and only once.
  */
 export function canMarkRefunded(booking: BookingForAdmin): boolean {

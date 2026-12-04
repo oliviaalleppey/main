@@ -575,7 +575,7 @@ export class BookingService {
             }
         }
 
-        // 3. Duplicate protection lives in initiateEasebuzzPaymentAction, which
+        // 3. Duplicate protection lives in initiatePaymentAction, which
         // claims the session before calling this. The idempotency key that used
         // to be checked here hashed a txnid made fresh on every attempt, so it
         // never matched anything.

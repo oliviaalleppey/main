@@ -14,11 +14,13 @@ export function BookingAdminActions({
     bookingNumber,
     canCancel,
     canMarkRefunded,
+    paidVia,
 }: {
     bookingId: string;
     bookingNumber: string;
     canCancel: boolean;
     canMarkRefunded: boolean;
+    paidVia: string | null;
 }) {
     const router = useRouter();
     const [busy, setBusy] = useState(false);
@@ -57,7 +59,7 @@ export function BookingAdminActions({
     const handleRefunded = () => {
         const note = prompt(
             `Mark ${bookingNumber} as refunded?\n\n` +
-            'Only do this after the refund has been made in Easebuzz.\n\n' +
+            `Only do this after the refund has been made in ${paidVia ?? 'the payment gateway'}.\n\n` +
             'Refund reference or note (optional):',
         );
         if (note === null) return;

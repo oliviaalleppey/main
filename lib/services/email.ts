@@ -389,7 +389,7 @@ export async function sendUnconfirmedPaymentAlertToStaff(params: {
     const headline = {
       rejected: 'Hotsoft rejected this reservation',
       stalled: 'Hotsoft has not confirmed this reservation after repeated retries',
-      late_success: 'Easebuzz reported this payment successful after it was recorded as failed. The guest was shown a failed payment — refund it or honour the booking',
+      late_success: 'The payment gateway reported this payment successful after it was recorded as failed. The guest was shown a failed payment — refund it or honour the booking',
     }[reason];
     const adminUrl = `${process.env.NEXT_PUBLIC_BASE_URL || 'https://oliviaalleppey.com'}/admin/bookings/${bookingId}`;
 
