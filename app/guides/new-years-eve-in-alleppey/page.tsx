@@ -1,12 +1,15 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import { pageMetadata, absoluteUrl, BRAND } from '@/lib/seo';
-import { getGuide } from '@/lib/guides';
+import { GUIDES, getGuide } from '@/lib/guides';
 import { PACKAGE_PRICE_PAISE, GST_RATE, ROOM_ADDONS, EXTRAS, formatINR } from '@/lib/masquerade-offer';
 import JsonLd from '@/components/seo/json-ld';
 import { breadcrumbSchema, faqSchema, HOTEL_ID } from '@/lib/structured-data';
 
-const guide = getGuide('new-years-eve-in-alleppey')!;
+// The raw entry, so metadata still builds after the guide has expired; the page
+// itself checks getGuide() (which hides expired guides) on every render.
+const guide = GUIDES.find((g) => g.slug === 'new-years-eve-in-alleppey')!;
 
 export const metadata = pageMetadata({
     title: guide.title,
@@ -42,6 +45,8 @@ const h2 = 'text-2xl md:text-4xl font-serif text-[var(--text-dark)] mb-5 trackin
 const p = 'text-lg text-[#403A35] leading-relaxed';
 
 export default function NewYearsEvePage() {
+    // Past its expiry the page is gone (404) until someone clears `expires`.
+    if (!getGuide(guide.slug)) notFound();
     const price = formatINR(PACKAGE_PRICE_PAISE);
 
     return (

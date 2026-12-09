@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { pageMetadata } from '@/lib/seo';
-import { GUIDES } from '@/lib/guides';
+import { liveGuides } from '@/lib/guides';
 import JsonLd from '@/components/seo/json-ld';
 import { breadcrumbSchema } from '@/lib/structured-data';
 
@@ -24,7 +24,7 @@ export default function GuidesPage() {
             </section>
             <section className="px-6 md:px-12 pb-24">
                 <div className="max-w-4xl mx-auto grid gap-6 md:grid-cols-2">
-                    {GUIDES.map((guide) => (
+                    {liveGuides().map((guide) => (
                         <Link
                             key={guide.slug}
                             href={`/guides/${guide.slug}`}

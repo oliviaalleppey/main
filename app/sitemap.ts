@@ -4,7 +4,7 @@ import { diningOutlets, roomTypes, venues } from "@/lib/db/schema";
 import { and, eq, ne } from "drizzle-orm";
 import { absoluteUrl } from "@/lib/seo";
 import { findParentVenue } from "@/lib/venue-sections";
-import { GUIDES } from "@/lib/guides";
+import { liveGuides } from "@/lib/guides";
 
 // Regenerate at most once a day; room and outlet slugs change rarely.
 export const revalidate = 86400;
@@ -102,7 +102,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             priority: 0.7,
         }));
 
-    const guideEntries: MetadataRoute.Sitemap = GUIDES.map((guide) => ({
+    const guideEntries: MetadataRoute.Sitemap = liveGuides().map((guide) => ({
         url: absoluteUrl(`/guides/${guide.slug}`),
         lastModified: new Date(guide.updated),
         changeFrequency: "monthly",

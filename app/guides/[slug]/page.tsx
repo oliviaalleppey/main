@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { pageMetadata, absoluteUrl, BRAND } from '@/lib/seo';
-import { GUIDES, getGuide } from '@/lib/guides';
+import { GUIDES, getGuide, liveGuides } from '@/lib/guides';
 import JsonLd from '@/components/seo/json-ld';
 import { breadcrumbSchema, faqSchema, HOTEL_ID } from '@/lib/structured-data';
 
@@ -24,7 +24,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     if (!guide) notFound();
 
     const url = absoluteUrl(`/guides/${guide.slug}`);
-    const related = GUIDES.filter((other) => other.slug !== guide.slug);
+    const related = liveGuides().filter((other) => other.slug !== guide.slug);
 
     return (
         <main className="min-h-screen bg-[var(--surface-cream)] font-sans">

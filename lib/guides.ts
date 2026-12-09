@@ -25,6 +25,11 @@ export type Guide = {
     updated: string;
     /** Where the closing call-to-action points. */
     cta: { label: string; href: string };
+    /**
+     * Optional ISO timestamp (with offset) after which the guide is gone: it
+     * 404s and drops out of the guides index and the sitemap. For event pages.
+     */
+    expires?: string;
 };
 
 export const GUIDES: Guide[] = [
@@ -319,6 +324,8 @@ export const GUIDES: Guide[] = [
         ],
         updated: "2026-10-24",
         cta: { label: "Book the 31st Night", href: "/" },
+        // Event page: it comes down at noon IST on 1 January 2027, after the night.
+        expires: "2027-01-01T12:00:00+05:30",
     },
     {
         slug: "kochi-airport-to-alleppey",
@@ -453,6 +460,18 @@ export const GUIDES: Guide[] = [
     },
 ];
 
+/** False once a guide's `expires` time has passed. */
+export function isGuideLive(guide: Guide, now: Date = new Date()): boolean {
+    return !guide.expires || now.getTime() < new Date(guide.expires).getTime();
+}
+
+/** Guides that should still be shown, linked and listed in the sitemap. */
+export function liveGuides(now: Date = new Date()): Guide[] {
+    return GUIDES.filter((guide) => isGuideLive(guide, now));
+}
+
+/** A guide by slug, or undefined if it does not exist or has expired. */
 export function getGuide(slug: string): Guide | undefined {
-    return GUIDES.find((guide) => guide.slug === slug);
+    const guide = GUIDES.find((g) => g.slug === slug);
+    return guide && isGuideLive(guide) ? guide : undefined;
 }
