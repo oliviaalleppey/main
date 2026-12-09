@@ -218,6 +218,30 @@ export const PLAN_GUIDES: Guide[] = [
                     "On a short trip, travel time is the enemy. A hotel on the lakeshore means you step out to the water instead of crossing town, which gives you back an hour on each day.",
                 ],
             },
+            {
+                heading: "A Friday-to-Sunday plan",
+                paragraphs: [
+                    "Friday evening: arrive, check in and have a light dinner. Saturday: an early canoe or houseboat cruise, lunch, a rest and a sunset walk by the lake. Sunday: a slow breakfast, a spa treatment or a swim and a late-morning departure. The plan fits one big outing into the weekend and leaves the rest open.",
+                ],
+            },
+            {
+                heading: "Getting there for a weekend",
+                paragraphs: [
+                    "Drivers from Kochi should leave early on Friday or Saturday to avoid traffic. If you take the train, book ahead, since weekend trains fill up. Pre-book a taxi from Alappuzha station to the lakeshore. If you are coming from Bengaluru, Chennai or Coimbatore, a morning flight to Kochi followed by a drive makes Saturday a full day.",
+                ],
+            },
+            {
+                heading: "Making the most of a short stay",
+                paragraphs: [
+                    "Book the cruise and your treatment before you arrive. Keep the first afternoon free, and avoid scheduling anything on the morning you leave. Pack light, carry a hat and bring a book for the evening.",
+                ],
+            },
+            {
+                heading: "When a weekend works best",
+                paragraphs: [
+                    "October to March is the best season. Weekends from December to February are the busiest, so book early. In the monsoon, a weekend with a spa and a good restaurant is a quiet, restful break.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -227,6 +251,21 @@ export const PLAN_GUIDES: Guide[] = [
             {
                 question: "Is a weekend enough?",
                 answer: "For one cruise, the beach and good food, yes. Plan three nights if you also want Kuttanad or a day trip.",
+            },
+            {
+                question: "What time should I arrive?",
+                answer:
+                    "By midday if you can, so you have a full afternoon by the water.",
+            },
+            {
+                question: "Is a long weekend better?",
+                answer:
+                    "Yes. A third night lets you add Kuttanad or a temple without rushing.",
+            },
+            {
+                question: "How do I choose between a houseboat and a canoe?",
+                answer:
+                    "If you have only one outing, a canoe shows village life up close, and a houseboat gives comfort and a long lunch.",
             },
         ],
         updated: "2026-12-16",
@@ -262,6 +301,30 @@ export const PLAN_GUIDES: Guide[] = [
                     "Book rooms and cruises as early as you can for December dates. Keep flexible on the day of arrival if you can, as midweek is easier to confirm than weekends.",
                 ],
             },
+            {
+                heading: "Planning around crowds",
+                paragraphs: [
+                    "The days before Christmas and the week around New Year are the busiest. If you can travel in the first half of December or in early January, you will find lower prices and fewer crowds. Book cruises for the morning, when it is cooler and the lake is calm, and avoid the middle of the day when boats queue at jetties.",
+                ],
+            },
+            {
+                heading: "What to pack for December",
+                paragraphs: [
+                    "Days are warm, mornings and evenings are cooler, and there is little rain. Light cotton, a hat and sun protection are still essential, plus a light layer for the evening breeze by the lake. A scarf helps on the boat. If you plan to attend a church service at Christmas, carry modest clothes.",
+                ],
+            },
+            {
+                heading: "Events and atmosphere",
+                paragraphs: [
+                    "Churches are lit with stars and cribs, markets sell cakes and decorations and many hotels host special dinners. Kerala's Christmas cakes and plum puddings appear in bakeries, and it is a good time to try local sweets. For New Year's Eve, many hotels host a gala, so check what is on and book early.",
+                ],
+            },
+            {
+                heading: "Getting around",
+                paragraphs: [
+                    "Roads are busy, and taxis are in demand, so book transfers in advance. Allow extra time for travel between Kochi and Alleppey, particularly on Fridays and Sundays. If you are doing day trips, start early.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -271,6 +334,21 @@ export const PLAN_GUIDES: Guide[] = [
             {
                 question: "Do I need to book a houseboat in advance in December?",
                 answer: "Yes. Cruises and rooms fill quickly in the second half of the month.",
+            },
+            {
+                question: "Is December too crowded?",
+                answer:
+                    "It is busy, but the weather is the best of the year. Book early and plan outdoor activities for the morning.",
+            },
+            {
+                question: "Do I need a jacket?",
+                answer:
+                    "Only a light layer for the evening. Days are warm.",
+            },
+            {
+                question: "What should I book first?",
+                answer:
+                    "The room, then the cruise. Both fill up first.",
             },
         ],
         updated: "2026-12-10",
@@ -306,6 +384,30 @@ export const PLAN_GUIDES: Guide[] = [
                     "Bring a light rain jacket or umbrella, quick-drying clothes and shoes you do not mind getting wet. Plan indoor time at the spa and restaurants between showers.",
                 ],
             },
+            {
+                heading: "A monsoon day that works",
+                paragraphs: [
+                    "Start with a late breakfast and, if the sky is clear, a short boat ride on the lake or a walk along the shore. Spend the afternoon at the spa, with a long lunch and a swim in the indoor pool if the hotel has one. In the evening, watch the rain from a balcony or a covered restaurant, and have a warm Kerala meal. It is a slow, restful rhythm.",
+                ],
+            },
+            {
+                heading: "Is it safe to travel?",
+                paragraphs: [
+                    "Heavy rain can cause local flooding and road delays, so check the forecast and the advice of the hotel before you travel. Boat operators will stop sailing if conditions are unsafe, and you should follow their judgement. Keep some flexibility in your schedule and carry insurance that covers weather delays.",
+                ],
+            },
+            {
+                heading: "Ayurveda in the rains",
+                paragraphs: [
+                    "Traditional Ayurvedic centres often promote the monsoon as the best season for rejuvenation therapies, when the air is cool and damp and the body is thought to be most receptive. Programmes run over several days, so plan a longer stay if you want a full course. Ask the spa for what they recommend.",
+                ],
+            },
+            {
+                heading: "What to see in the green season",
+                paragraphs: [
+                    "The paddy fields are bright green, coconut palms are glossy and the canals are full. Early mornings are often clear after overnight rain, and the light is soft. It is a good time for photography, as long as your gear is protected from the wet.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -315,6 +417,21 @@ export const PLAN_GUIDES: Guide[] = [
             {
                 question: "Is the monsoon cheaper?",
                 answer: "Room rates are often lower than in peak season, except around the boat race.",
+            },
+            {
+                question: "Which months are the heaviest rain?",
+                answer:
+                    "June and July are typically the wettest, but patterns vary.",
+            },
+            {
+                question: "Do hotels offer lower rates?",
+                answer:
+                    "Often yes, apart from race and festival weekends.",
+            },
+            {
+                question: "Can I still do a cruise?",
+                answer:
+                    "In light rain, yes. In heavy rain, operators may cancel. Ask on the morning.",
             },
         ],
         updated: "2027-02-24",
@@ -350,6 +467,30 @@ export const PLAN_GUIDES: Guide[] = [
                     "Late in the season you may get short thunderstorms in the evening. They cool things down, and the sunsets afterwards can be spectacular.",
                 ],
             },
+            {
+                heading: "Cooling off, Kerala style",
+                paragraphs: [
+                    "Drink tender coconut water, buttermilk and fresh fruit juices, and eat lighter meals such as curd rice, fish curry and vegetable dishes. Take a swim in the afternoon and shower often. Choose light cotton, avoid dark colours and wear a hat. A fan or air-conditioned room is a necessity, so check before you book.",
+                ],
+            },
+            {
+                heading: "The best hours of the day",
+                paragraphs: [
+                    "Plan cruises and walks between six and ten in the morning and after four in the afternoon. The lake is calm at dawn, and the sunsets in the pre-monsoon sky can be dramatic. In the middle of the day, rest, read or enjoy a spa treatment.",
+                ],
+            },
+            {
+                heading: "Why summer can be good value",
+                paragraphs: [
+                    "Room rates are often lower than in peak season, and boat operators and restaurants are less busy. If you can tolerate the heat, you get more space and attention. School holidays in April and May bring families, so weekends are busier than weekdays.",
+                ],
+            },
+            {
+                heading: "Preparing for the heat",
+                paragraphs: [
+                    "Carry water, use sun protection and avoid strenuous activity at midday. Take regular breaks, and watch for signs of heat exhaustion, such as headache, dizziness and heavy sweating. Children and older travellers need extra care.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -359,6 +500,21 @@ export const PLAN_GUIDES: Guide[] = [
             {
                 question: "Is it a good time for families?",
                 answer: "Yes, with a pool and air-conditioned rooms. School holidays make weekends busier.",
+            },
+            {
+                question: "Is Alleppey hot in March?",
+                answer:
+                    "It begins to warm up in March and is hot and humid by April and May.",
+            },
+            {
+                question: "Are cruises available in summer?",
+                answer:
+                    "Yes, and early morning and late afternoon are the best times.",
+            },
+            {
+                question: "Is a pool important in summer?",
+                answer:
+                    "Very. A pool is the best way to cool off in the afternoon.",
             },
         ],
         updated: "2027-02-15",
@@ -394,6 +550,30 @@ export const PLAN_GUIDES: Guide[] = [
                     "Rooms around Onam and the boat race fill early. Book as soon as dates are announced, and expect some shops and services to close on the main festival days.",
                 ],
             },
+            {
+                heading: "The ten days of Onam",
+                paragraphs: [
+                    "Onam is celebrated over ten days, with the main day, Thiruvonam, at the end. Homes make a pookalam each day, which grows larger as the festival goes on. Families wear new clothes, often in cream and gold, and share the sadya on Thiruvonam. There are cultural programmes, games and boat races across the region.",
+                ],
+            },
+            {
+                heading: "What to eat",
+                paragraphs: [
+                    "The sadya is the centrepiece, with rice, sambar, avial, thoran, olan, pickles, banana chips, payasam and more, served on a banana leaf. Many hotels and restaurants offer a festival sadya, usually by reservation. If you want to try it, ask early, and choose a place that makes it fresh.",
+                ],
+            },
+            {
+                heading: "Travel and logistics",
+                paragraphs: [
+                    "Roads and trains are busy before Onam as families return home, and some shops and services close on the main days. Book your transport early and carry cash for small shops. Hotels fill quickly, particularly if the festival coincides with the boat race weekend.",
+                ],
+            },
+            {
+                heading: "Being a respectful visitor",
+                paragraphs: [
+                    "Onam is a family and community festival. Join in where invited, ask before taking photographs of people at home and dress neatly for festival events. A simple greeting, Onashamsakal, is appreciated.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -403,6 +583,21 @@ export const PLAN_GUIDES: Guide[] = [
             {
                 question: "Where can I try an Onam sadya?",
                 answer: "Many restaurants and hotels offer a sadya on festival days. Ask ahead, as seats are limited.",
+            },
+            {
+                question: "What is the main day of Onam?",
+                answer:
+                    "Thiruvonam, the tenth day.",
+            },
+            {
+                question: "Can visitors join in?",
+                answer:
+                    "Yes, in public events and at hotels and restaurants offering festival meals.",
+            },
+            {
+                question: "Is the boat race part of Onam?",
+                answer:
+                    "Several boat races fall around Onam, including the Nehru Trophy Boat Race, usually in August.",
             },
         ],
         updated: "2027-03-03",
@@ -564,6 +759,30 @@ export const PLAN_GUIDES: Guide[] = [
                     "A small day bag, a power bank and a scarf or cap for the sun on the boat are worth having. Swimwear is useful if your hotel has a pool.",
                 ],
             },
+            {
+                heading: "A sample packing list",
+                paragraphs: [
+                    "Clothing: five light cotton tops, three bottoms, one modest outfit for temples, swimwear, sleepwear and a light jacket. Footwear: sandals, comfortable walking shoes and flip-flops for the pool. Health: sun cream, repellent, rehydration salts, basic medicines and any prescriptions. Gadgets: phone, charger, power bank, a plug adapter if needed and a waterproof pouch. Documents: ID, booking confirmations and some cash.",
+                ],
+            },
+            {
+                heading: "What not to bring",
+                paragraphs: [
+                    "Leave heavy jackets, dark synthetic clothes and expensive jewellery at home. Avoid carrying too many electronics to the water. Pack light, since hotels do laundry and local shops sell what you forget.",
+                ],
+            },
+            {
+                heading: "Packing for the monsoon",
+                paragraphs: [
+                    "Add a compact umbrella or rain jacket, a dry bag and quick-dry clothing. Choose shoes that dry quickly, and carry spare socks. Wrap electronics in plastic bags.",
+                ],
+            },
+            {
+                heading: "Packing for children",
+                paragraphs: [
+                    "Bring hats, sun cream, a change of clothes for every day and snacks. A small towel, wipes and a swim shirt help. Life jackets can be provided on boats, but check sizes in advance.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -573,6 +792,21 @@ export const PLAN_GUIDES: Guide[] = [
             {
                 question: "Is mosquito repellent necessary?",
                 answer: "It helps in the evening and on the water. Carry a small bottle.",
+            },
+            {
+                question: "Is laundry available?",
+                answer:
+                    "Most hotels offer laundry. Ask about timings and charges.",
+            },
+            {
+                question: "Should I bring a power adapter?",
+                answer:
+                    "India uses type C, D and M plugs. Carry an adapter if your devices need one.",
+            },
+            {
+                question: "Do I need a rain jacket?",
+                answer:
+                    "In the monsoon, yes. At other times, a small umbrella is enough for a sudden shower.",
             },
         ],
         updated: "2027-01-29",

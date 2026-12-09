@@ -97,6 +97,31 @@ const CORE_GUIDES: Guide[] = [
                     "Expect a heat: it is monsoon season, so carry rain cover, and plan indoor time at the spa or the restaurants between heats.",
                 ],
             },
+            {
+                heading: "How race day unfolds",
+                paragraphs: [
+                    "Gates to the viewing areas open in the morning, and the first heats begin around midday. Heats narrow the field until the final, which is held near the finishing point on Punnamada Lake. Between races, crews, officials and spectators move along the bank, and there is a festival atmosphere with music, food stalls and flag-waving crowds. Plan to be in place before the first heats, since access roads fill quickly.",
+                    "A hotel at the finishing point lets you step out, watch, and step back in for lunch, a rest or a shower, which is hard to do from a seat in the stands. If you are not staying at the lake, ask how you will get to and from the viewing area when roads close.",
+                ],
+            },
+            {
+                heading: "What to carry on the day",
+                paragraphs: [
+                    "Carry a hat, sun cream, a light rain cover and a bottle of water, since the day can swing between strong sun and a sudden shower. Keep your phone and camera in a waterproof pouch. Wear shoes that can get wet, and carry small cash for stalls. If you are bringing children, plan breaks, shade and a meeting point in case of crowds.",
+                ],
+            },
+            {
+                heading: "Beyond the race",
+                paragraphs: [
+                    "The days around the race are a good time to see the town. Visit the old canals and markets, take a canoe through a village canal, and try the local food. Many hotels extend their programmes around race weekend, with special dining and entertainment. Ask what is on, and book a spa treatment for the day after, when the crowds have gone.",
+                ],
+            },
+            {
+                heading: "Choosing your dates",
+                paragraphs: [
+                    "Arrive the day before the race and leave the day after if you can. Early arrival avoids race-day traffic, and a later departure avoids the rush home. If the race falls on a Saturday, as it often does, expect the whole weekend to be busy, and book transfers in advance.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -113,6 +138,21 @@ const CORE_GUIDES: Guide[] = [
                 question: "How early should I book a room for race weekend?",
                 answer:
                     "As early as you can once the date is confirmed. Rooms near Punnamada are in highest demand around the race.",
+            },
+            {
+                question: "Can I watch the race from the hotel?",
+                answer:
+                    "From a hotel on the shore near the finishing point you may see part of the race from the waterfront. For a full view, tickets for the stands are available through the organisers.",
+            },
+            {
+                question: "Is it suitable for children?",
+                answer:
+                    "Yes, with shade, water and a plan for crowds. Noise from the crowds can be loud, so bring ear protection for small children if needed.",
+            },
+            {
+                question: "What if it rains?",
+                answer:
+                    "Races usually continue in light rain. Heavy rain or high water can delay or change the schedule. Keep your plans flexible.",
             },
         ],
         updated: "2026-10-24",
@@ -359,6 +399,30 @@ const CORE_GUIDES: Guide[] = [
                     "Our team can help arrange a cruise. Contact reservations when you book.",
                 ],
             },
+            {
+                heading: "Comfort and space",
+                paragraphs: [
+                    "A resort or hotel room is larger, cooler and quieter than a houseboat cabin, with a proper bathroom, reliable air conditioning, a wardrobe and a bed that is the same every night. A houseboat is a small floating home: the rooms are compact, the power comes from a generator and the air conditioning often runs only for part of the night. If comfort is your priority, a hotel wins. If novelty is your priority, a houseboat does.",
+                ],
+            },
+            {
+                heading: "Food and facilities",
+                paragraphs: [
+                    "A hotel has several restaurants, a pool, a spa and a gym, plus staff available at all hours. A houseboat has a cook, a small kitchen and set meals, usually Kerala home cooking, which many guests count among the best food of their trip. If you like choice and flexibility, choose a hotel. If you like a single, excellent home-cooked meal at the water's edge, choose a houseboat.",
+                ],
+            },
+            {
+                heading: "Cost and value",
+                paragraphs: [
+                    "Houseboats are priced by the boat and by the hour or night, and prices vary widely by season and by the size and quality of the boat. Hotels price by the room. For two people, a day cruise on a houseboat plus a night in a hotel is often better value than a night on a houseboat, since you see the same water and sleep in more comfort.",
+                ],
+            },
+            {
+                heading: "A sensible way to combine both",
+                paragraphs: [
+                    "Many guests book a hotel for the whole stay and add a day cruise on a houseboat, usually from morning to late afternoon, with lunch on board. Others add one night on a houseboat in the middle of a longer stay. Both give you the experience of the boat without the compromise of sleeping on it for every night.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -370,6 +434,21 @@ const CORE_GUIDES: Guide[] = [
                 question: "Can I arrange a backwater cruise from Olivia Alleppey?",
                 answer:
                     "Yes. Contact our reservations team when booking and we can help arrange a cruise.",
+            },
+            {
+                question: "Is a houseboat or a resort better for families?",
+                answer:
+                    "A resort is usually easier with children because of the pool, space and dining choices. A day cruise adds the boat experience.",
+            },
+            {
+                question: "Can I do both?",
+                answer:
+                    "Yes. A hotel stay with a day cruise, or one houseboat night inside a longer hotel stay, is a popular combination.",
+            },
+            {
+                question: "Is a houseboat night worth it?",
+                answer:
+                    "It is memorable, but think about heat, space and mosquitoes. Many guests find a day cruise enough.",
             },
         ],
         updated: "2026-10-24",
@@ -598,6 +677,30 @@ const CORE_GUIDES: Guide[] = [
                     "Two or three nights is enough for the cruise, the spa and time to do nothing. Pair it with Munnar or Thekkady for a fuller Kerala itinerary.",
                 ],
             },
+            {
+                heading: "A three-night honeymoon plan",
+                paragraphs: [
+                    "Night one: arrive, settle in and take a short sunset boat ride on the lake, then a quiet dinner. Night two: a morning canoe ride through the village canals, a long lunch, a couples' spa treatment in the afternoon and dinner by the water. Night three: a slow morning, Marari Beach or the Ambalappuzha temple, and a farewell dinner. The plan leaves space to do nothing, which is the point of a honeymoon.",
+                ],
+            },
+            {
+                heading: "Choosing the room",
+                paragraphs: [
+                    "A lake-view room or suite gives you the view and the quiet. A balcony adds a private place for tea in the morning and a drink in the evening. Ask about room position, noise and privacy, and tell the team that it is your honeymoon so they can note it. At Olivia Alleppey, you can ask about the lake-view balcony suites and the Boat Race Suite.",
+                ],
+            },
+            {
+                heading: "When to go",
+                paragraphs: [
+                    "December to February is the best weather and also the busiest. October, November and March are quieter and often better value. The monsoon is green and romantic in its own way, and a good time for couples' Ayurvedic treatments, but keep your plans flexible.",
+                ],
+            },
+            {
+                heading: "Combining Alleppey with other places",
+                paragraphs: [
+                    "Many couples pair Alleppey with Munnar for tea hills, Thekkady for spice country or Kochi for culture. End the trip by the water, so you finish with rest instead of long drives. If you are flying out of Kochi, allow about two hours by road from Alleppey, plus time at the airport.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -608,6 +711,21 @@ const CORE_GUIDES: Guide[] = [
                 question: "Which rooms suit couples best?",
                 answer:
                     "Rooms and suites with a lake view. See the rooms page for balcony and suite options.",
+            },
+            {
+                question: "Is Alleppey good for a honeymoon?",
+                answer:
+                    "Yes, for the quiet, the water and the long evenings. It suits couples who want rest more than activity.",
+            },
+            {
+                question: "Should we stay on a houseboat?",
+                answer:
+                    "A night on a houseboat is memorable, but many couples prefer a hotel for comfort and a day cruise for the boat.",
+            },
+            {
+                question: "How do I tell the hotel it is our honeymoon?",
+                answer:
+                    "Mention it when you book or contact reservations, and we will note it for your stay.",
             },
         ],
         updated: "2026-10-24",
@@ -642,6 +760,30 @@ const CORE_GUIDES: Guide[] = [
                     "Ask reservations about extra beds and children's meals when you book.",
                 ],
             },
+            {
+                heading: "Keeping children happy",
+                paragraphs: [
+                    "Children enjoy the water most, so plan a short boat ride on the first afternoon and a longer one later. Keep days short, with a rest after lunch and pool time in the afternoon. Carry snacks and water, hats and sun cream, and a change of clothes. A hotel with a pool and a restaurant that serves plain food makes everything easier.",
+                ],
+            },
+            {
+                heading: "Rooms and layout",
+                paragraphs: [
+                    "Ask about family rooms, connecting rooms and extra beds. A room close to the restaurant and the pool saves walking, and a balcony is a good place for a quiet moment while children nap. Check the age policy for extra beds, and ask about cots in advance.",
+                ],
+            },
+            {
+                heading: "Activities by age",
+                paragraphs: [
+                    "Toddlers like pool time and short boat rides. Primary-age children enjoy canoe rides, watching birds and fishing boats, and cycling on quiet roads. Teenagers often like a longer cruise, a cooking session or a trip to the beach. Match each outing to the youngest child's energy and plan the day around it.",
+                ],
+            },
+            {
+                heading: "Safety on the water",
+                paragraphs: [
+                    "Insist on life jackets that fit, keep children seated and supervised on boats and avoid swimming in the lake. Use a hotel pool with a lifeguard or close supervision. Apply sun cream often and keep children hydrated, since the heat and humidity tire them quickly.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -652,6 +794,21 @@ const CORE_GUIDES: Guide[] = [
             {
                 question: "Does Olivia Alleppey have family rooms?",
                 answer: "Yes. See the Canal View Superior Family room on the rooms page.",
+            },
+            {
+                question: "What is the best age to bring children?",
+                answer:
+                    "Any age works with planning. Older children enjoy the activities more, while toddlers need slower days.",
+            },
+            {
+                question: "Are cots available?",
+                answer:
+                    "Ask the hotel in advance, and confirm any age or charge for extra beds.",
+            },
+            {
+                question: "Is the food child-friendly?",
+                answer:
+                    "Plain rice, dal, appam and fruit are easy choices, and restaurants can adjust spice levels.",
             },
         ],
         updated: "2026-10-24",
