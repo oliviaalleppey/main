@@ -14,35 +14,97 @@ export const STAY_GUIDES: Guide[] = [
         description:
             "Where to stay in Alleppey: the lakeshore at Punnamada, the town centre, the beach and a houseboat. Which area suits which kind of trip.",
         intro:
-            "Alleppey is small, but where you stay changes your trip. These are the main choices.",
+            "Alleppey is a small town, but where you sleep changes your whole trip. The lakeshore, the town centre, the beach and a houseboat each give you a very different few days. This guide explains the options honestly, so you can pick the one that suits the trip you want.",
         sections: [
             {
-                heading: "On the lakeshore at Punnamada",
+                heading: "The Punnamada lakeshore",
                 paragraphs: [
-                    "Punnamada is where the Nehru Trophy Boat Race finishes and where many cruises begin. Staying here puts you at the water with views of the lake, away from the town traffic. Olivia Alleppey is at Finishing Point, Punnamada.",
+                    "Punnamada is the stretch of shore along the lake to the north-east of town, where the Nehru Trophy Boat Race finishes and where many backwater cruises begin. Hotels here have water views and are away from the town's traffic. You step out to the lake, which saves an hour a day compared with crossing town. It is the best choice for first-time visitors, couples and anyone who wants comfort and a view.",
+                    "Olivia Alleppey is at Finishing Point, Punnamada, on this shore. The lake-view rooms and suites look over the backwaters, and the property has a pool, a spa and several restaurants on site.",
                 ],
             },
             {
-                heading: "In the town centre",
+                heading: "The town centre",
                 paragraphs: [
-                    "Good for markets, canals and budget stays, but busier and further from open water.",
+                    "The old town has canals, markets, small shops and a lot of budget guesthouses. It suits travellers who want to walk and eat at local places. The trade-off is traffic and noise, and you are further from open water, so you will rely on autos to reach the lake and the cruises.",
+                    "If you choose the town, check the exact location. A guesthouse on a quiet canal is very different from one on a main road.",
                 ],
             },
             {
-                heading: "At the beach or on a houseboat",
+                heading: "Alappuzha Beach and the coast",
                 paragraphs: [
-                    "Beach stays suit short seaside breaks. A houseboat gives a night on the water but fewer comforts than a hotel.",
+                    "A few hotels and homestays sit near the beach. They suit travellers who want a seaside break with a short trip to the backwaters. Remember that the sea can be rough, especially in the monsoon, and that the beach is a public space with vendors and crowds at sunset.",
+                    "Marari Beach, to the north, has a quieter coastline and a few resorts, but it is about half an hour from the backwater experiences.",
+                ],
+            },
+            {
+                heading: "A houseboat",
+                paragraphs: [
+                    "A night on a houseboat is memorable, but not for everyone. The space is small, air conditioning depends on a generator, and boats usually stop sailing at dusk. Many guests choose a hotel for comfort and a day cruise for the boat experience. If you do want a night on the water, make it one night in a longer stay.",
+                ],
+            },
+            {
+                heading: "How to choose",
+                paragraphs: [
+                    "Decide what you want most. If it is the water and a view, stay on the lakeshore. If it is local life and a lower budget, choose the town. If it is the sea, stay near the beach. If it is the novelty of sleeping on a boat, book one night and stay in a hotel for the rest.",
+                    "Check recent photos, read recent reviews and ask whether the room really looks over the water. A lake view is the main reason to pay more.",
+                ],
+            },
+            {
+                heading: "Booking tips",
+                paragraphs: [
+                    "Book early for December to February, long weekends and the boat race in August. Compare rates on the hotel's own site, since direct bookings often come with the best rates and easier changes. Ask about airport or station transfers when you book.",
+                ],
+            },
+            {
+                heading: "A sample three-night plan by area",
+                paragraphs: [
+                    "Many guests split their stay. Spend two nights on the lakeshore for the cruises, the pool and the spa, then add one night in a quiet homestay in the countryside around Kuttanad for a more rural experience. Or do the reverse and finish the trip with the comfort of a hotel. If your time is short, do all your nights in one place and use day trips to see the rest.",
+                    "If you are travelling with children or elderly relatives, a single base with a pool, a lift and a restaurant on site makes the trip much easier than moving around.",
+                ],
+            },
+            {
+                heading: "Questions to ask before you book",
+                paragraphs: [
+                    "Does the room face the lake, a courtyard or a road? How far is the hotel from the cruise departure points and the railway station? Is there a lift, a pool and a restaurant that serves all day? What is the cancellation policy? Hotels that answer these clearly are usually easy to deal with once you arrive.",
                 ],
             },
         ],
         faqs: [
             {
                 question: "Which area is best for first-time visitors?",
-                answer: "The Punnamada lakeshore, for water views and easy access to cruises.",
+                answer:
+                    "The Punnamada lakeshore, for water views and easy access to cruises and the quieter side of town.",
             },
             {
-                question: "Can I do both a hotel and a houseboat?",
-                answer: "Yes. Many guests stay in a hotel and take a day cruise, or add one night on a boat.",
+                question: "Is it better to stay in a hotel or a houseboat?",
+                answer:
+                    "A hotel is more comfortable. A houseboat is a novelty. Many guests combine a hotel stay with a day cruise or one houseboat night.",
+            },
+            {
+                question: "How far is the lakeshore from the town centre?",
+                answer:
+                    "A short auto or taxi ride, usually ten to twenty minutes depending on traffic.",
+            },
+            {
+                question: "When should I book?",
+                answer:
+                    "As early as possible for December to February and for the boat race in August.",
+            },
+            {
+                question: "Does Olivia Alleppey have a lake view?",
+                answer:
+                    "Yes. Many rooms and suites face the Punnamada backwaters. Ask reservations which rooms have the best view on your dates.",
+            },
+            {
+                question: "Do I need to stay near the water?",
+                answer:
+                    "Not strictly, but most of what people come for is on or near the water, so staying close saves time and makes the trip easier.",
+            },
+            {
+                question: "Is Alleppey better as a base or a stop?",
+                answer:
+                    "Both work. Many guests stay two to four nights and take day trips to Kumarakom, Kochi or the temples south of town.",
             },
         ],
         updated: "2026-12-10",

@@ -354,35 +354,107 @@ export const CULTURE_GUIDES: Guide[] = [
         description:
             "The dishes to try in Alleppey: karimeen pollichathu, fish curry, duck roast, appam and stew, puttu and kadala, plus where to eat them.",
         intro:
-            "Alleppey's cooking is built on coconut, fresh fish and spice. These are the dishes worth ordering.",
+            "Food is half the reason to visit Alleppey. The cooking is built on coconut, curry leaf, tamarind, black pepper and very fresh fish, and it tastes different from the food of the rest of India. You can eat well at a roadside stall and at a five-star hotel. This guide lists the dishes worth ordering, how to eat them, and some tips for first-time visitors.",
         sections: [
             {
                 heading: "Fish and seafood",
                 paragraphs: [
-                    "Karimeen, or pearl spot, is the local favourite, marinated and baked in banana leaf as pollichathu. Prawn and fish curries with rice are everyday staples.",
+                    "Karimeen, or pearl spot, is the fish of the backwaters and the local favourite. It is usually marinated in a paste of chilli, turmeric and spices and cooked wrapped in banana leaf, a dish called karimeen pollichathu. Fish curry with rice is the everyday meal in Kerala, made with kokum or tamarind for sourness and coconut for richness. Prawn curry, fried fish and squid roast are also common.",
+                    "If you have time for only one dish, order karimeen pollichathu.",
                 ],
             },
             {
-                heading: "Meat and breakfast",
+                heading: "Duck, meat and chicken",
                 paragraphs: [
-                    "Kuttanad duck roast is a regional speciality. For breakfast, try appam with vegetable stew, or puttu with kadala curry.",
+                    "Kuttanad duck roast is a regional speciality, slow-cooked in spices and coconut. Chicken and beef dishes are common across Kerala, as are parotta, a layered flatbread, with curry. Vegetarians are well served too: Kerala has a rich tradition of vegetable dishes, such as avial, thoran, olan and sambar.",
+                ],
+            },
+            {
+                heading: "Breakfast",
+                paragraphs: [
+                    "Appam, a lacy rice pancake, with vegetable or egg stew is a classic. Puttu, steamed rice and coconut cylinders, with kadala curry, a black chickpea curry, is another. Idiyappam, string hoppers, with stew or egg curry is common too. A good breakfast sets you up for a day on the water.",
+                ],
+            },
+            {
+                heading: "Sweets and drinks",
+                paragraphs: [
+                    "Payasam, a sweet milk or jaggery pudding, finishes a festival meal. Palpayasam from the Ambalappuzha temple is widely known. Try fresh tender coconut water on a hot afternoon, and strong Kerala tea or filter coffee in the morning. Ask about local fruit juices, including pineapple and sugarcane.",
                 ],
             },
             {
                 heading: "Where to eat",
                 paragraphs: [
-                    "Small family-run places serve some of the best food, and hotel restaurants are good for a relaxed meal. Finishing Point at Olivia Alleppey serves Kerala favourites and global dishes through the day.",
+                    "Small family-run places, called thattukada and meals hotels, serve some of the best food at the lowest prices. Hotel restaurants are good for a relaxed meal with air conditioning and a wider menu. Finishing Point at Olivia Alleppey serves Kerala favourites and global dishes from seven in the morning to eleven at night, and in-room dining runs through the night.",
+                    "Houseboat cruises include meals cooked on board, usually rice, fish or vegetable curries and fried fish. They are often the best meal of the trip.",
+                ],
+            },
+            {
+                heading: "Eating well and safely",
+                paragraphs: [
+                    "Choose busy places where food is cooked fresh. Drink bottled or filtered water. Start with milder dishes if you are not used to chilli, and ask for less spice. If you have allergies or dietary needs, tell the staff clearly, since coconut and fish are used widely.",
+                ],
+            },
+            {
+                heading: "A day of eating in Alleppey",
+                paragraphs: [
+                    "Start with appam and stew for breakfast, then a mid-morning tender coconut. Lunch is rice with fish curry, thoran and pickle, ideally on a cruise or at a village restaurant. In the afternoon, try a hot banana fritter, called pazham pori, with tea. Dinner can be karimeen pollichathu with appam, followed by payasam. That one day covers most of what makes the local cooking distinctive.",
+                    "Eat slowly, share dishes, and try at least one thing you cannot identify. The staff are usually glad to explain.",
+                ],
+            },
+            {
+                heading: "Local snacks worth trying",
+                paragraphs: [
+                    "Banana chips fried in coconut oil, unnakaya, a sweet fried plantain ball, and sukhiyan, a sweet lentil fritter, are everyday snacks. Tapioca with fish curry, called kappa and meen curry, is a hearty local meal that is worth trying once. You will find these at tea shops and in small restaurants across town.",
+                ],
+            },
+            {
+                heading: "Dining at Olivia Alleppey",
+                paragraphs: [
+                    "Our restaurants and bars include Finishing Point, our all-day restaurant, in-room dining around the clock and a pool lounge and brew bar for lighter meals and drinks. If you have a dish in mind, tell the team when you book and they will do their best to arrange it.",
+                ],
+            },
+            {
+                heading: "Tips for ordering",
+                paragraphs: [
+                    "Ask what is fresh that day, especially fish. Order a few dishes to share rather than one each, and add rice or appam to soak up the curries. If a dish is served by weight, ask the price before ordering. Finish with tea or coffee and, if you have room, a small sweet.",
                 ],
             },
         ],
         faqs: [
             {
                 question: "What is karimeen pollichathu?",
-                answer: "Pearl spot fish marinated in spices and cooked wrapped in banana leaf.",
+                answer:
+                    "Pearl spot fish marinated in spices and cooked wrapped in banana leaf. It is the best-known dish of the backwaters.",
             },
             {
                 question: "Is there vegetarian food in Alleppey?",
-                answer: "Yes. Kerala has many vegetarian dishes, and most restaurants offer them.",
+                answer:
+                    "Yes. Kerala has a rich tradition of vegetarian dishes, and most restaurants offer them.",
+            },
+            {
+                question: "Is the food very spicy?",
+                answer:
+                    "It can be. Ask for less spice when ordering. Coconut-based dishes tend to be milder.",
+            },
+            {
+                question: "What should I eat for breakfast?",
+                answer:
+                    "Appam with stew or puttu with kadala curry are the classics.",
+            },
+            {
+                question: "Is it safe to eat street food?",
+                answer:
+                    "Choose busy stalls with fresh food, and drink bottled water. If you are unsure, eat at your hotel or a well-reviewed restaurant.",
+            },
+            {
+                question: "Can I find non-spicy food for children?",
+                answer:
+                    "Yes. Plain rice with dal or mild curry, appam, idiyappam and fresh fruit are easy choices. Ask the restaurant to keep it mild.",
+            },
+            {
+                question: "Is alcohol available in Alleppey?",
+                answer:
+                    "Kerala has rules on where and when alcohol is sold. Hotels with a bar serve it to guests, and licensed outlets sell it elsewhere. Ask your hotel for guidance.",
             },
         ],
         updated: "2026-12-14",

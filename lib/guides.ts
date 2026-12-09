@@ -364,37 +364,105 @@ const CORE_GUIDES: Guide[] = [
         description:
             "How to travel from Cochin International Airport to Alleppey (Alappuzha): taxi, train and bus options, journey time and tips for reaching Punnamada.",
         intro:
-            "Cochin International Airport (COK) is the nearest major airport to Alleppey, roughly 80 to 90 km away. Most guests arrive by road or rail.",
+            "Cochin International Airport (COK) is the main gateway to Alleppey. It is roughly 80 to 90 kilometres away, and the journey takes around two to two and a half hours by road, depending on traffic and the time of day. There are several ways to make the trip, from a pre-booked taxi to a train from Ernakulam. This guide explains each, with tips for tired travellers arriving after a long flight.",
         sections: [
             {
-                heading: "By taxi",
+                heading: "By taxi: the simplest option",
                 paragraphs: [
-                    "A pre-booked taxi is the simplest option and takes about two to two and a half hours depending on traffic. Our reservations team can help arrange a pick-up if you tell us your flight details.",
+                    "A pre-booked taxi is the easiest way to reach Alleppey. The driver meets you at arrivals and takes you to the hotel door, and you never have to handle luggage on a train. The journey takes about two to two and a half hours. Traffic is heavier on weekday mornings and evenings and in the peak season from December to February, so allow extra time.",
+                    "Our reservations team can help arrange a pick-up if you share your flight details. Agree on the fare before you travel, or ask for a prepaid taxi at the airport.",
                 ],
             },
             {
-                heading: "By train",
+                heading: "By train from Ernakulam",
                 paragraphs: [
-                    "Alappuzha has its own railway station, on the line between Ernakulam and Thiruvananthapuram. From Kochi, take a train to Alappuzha, then a short taxi or auto-rickshaw ride to Punnamada.",
-                    "Check schedules on the Indian Railways site before you travel, as timings change.",
+                    "If you prefer the train, take a taxi or the airport bus to Ernakulam, the main railway junction in Kochi, then a train to Alappuzha station. The train takes a little over an hour, and Alappuzha is on the coastal line between Ernakulam and Thiruvananthapuram.",
+                    "Alappuzha station is a short taxi or auto-rickshaw ride from Punnamada. Check timings on the Indian Railways website, as they change by season, and book ahead on busy days.",
                 ],
             },
             {
                 heading: "By bus",
                 paragraphs: [
-                    "State and private buses run between Ernakulam and Alappuzha. They are cheap but slower and less comfortable with luggage.",
+                    "State and private buses run between Ernakulam and Alappuzha. They are cheap but slower and less comfortable with luggage. They suit light travellers on a budget, and not guests arriving late at night.",
+                ],
+            },
+            {
+                heading: "Arriving late at night",
+                paragraphs: [
+                    "If your flight lands late, pre-book a taxi and tell the hotel your arrival time. Most hotels, including ours, can check you in late. Avoid arranging transport at the airport with strangers, and use official or pre-booked taxis.",
+                ],
+            },
+            {
+                heading: "Before you go",
+                paragraphs: [
+                    "Keep the hotel's number handy, carry some cash and download an offline map. If you are visiting in the peak season, book your taxi in advance, since demand is high at the airport. If you are also visiting Kochi, consider a night there before Alleppey to recover from your flight.",
+                ],
+            },
+            {
+                heading: "What the road is like",
+                paragraphs: [
+                    "The route runs south from Kochi along the coast, passing through towns, bridges and stretches of paddy and backwater. It is a main road, with trucks, buses and many junctions, so average speeds are lower than the distance suggests. Drivers who know the route can avoid the worst bottlenecks, which is another reason to use a taxi arranged through your hotel.",
+                    "If you are prone to travel sickness, sit at the front and break the journey with a stop. Carry water and a snack.",
+                ],
+            },
+            {
+                heading: "Costs and what to expect",
+                paragraphs: [
+                    "Taxi fares depend on the vehicle, the season and the time of day. Ask for a fixed price in advance and check what is included, such as tolls and waiting time. Trains and buses are much cheaper, but you will pay in time and effort if you have luggage. For a family or a group, a taxi is usually the better value once you add up the cost of individual tickets and local transfers.",
+                ],
+            },
+            {
+                heading: "Planning your arrival day",
+                paragraphs: [
+                    "Try to arrive in Alleppey by mid-afternoon, so you have time to rest, take a short walk or boat ride by the lake and eat a relaxed dinner. If your flight arrives in the early hours, ask the hotel about early check-in, or about a day-use arrangement so you can rest before the room is ready. For departures, allow at least four hours before an international flight and three before a domestic one, since the road to the airport can be slow.",
                 ],
             },
         ],
         faqs: [
             {
                 question: "How far is Alleppey from Kochi airport?",
-                answer: "Roughly 80 to 90 km by road, about two to two and a half hours by car.",
+                answer:
+                    "Roughly 80 to 90 km by road, about two to two and a half hours by car.",
             },
             {
                 question: "Does Olivia Alleppey arrange airport transfers?",
                 answer:
                     "Contact our reservations team with your flight details and we can help arrange a transfer.",
+            },
+            {
+                question: "Is the train a good option from the airport?",
+                answer:
+                    "It works if you travel light and are happy to change at Ernakulam. A taxi is easier with luggage or a late arrival.",
+            },
+            {
+                question: "Which airport is nearer, Kochi or Trivandrum?",
+                answer:
+                    "Kochi is nearer, at roughly two hours. Trivandrum is three to four hours away.",
+            },
+            {
+                question: "Can I check in late?",
+                answer:
+                    "Tell the hotel your arrival time. Most hotels can check you in late with notice.",
+            },
+            {
+                question: "What is the best time to travel from the airport?",
+                answer:
+                    "Mid-morning and early afternoon avoid the heaviest weekday traffic. Late evening is quieter but tiring after a long flight.",
+            },
+            {
+                question: "Are there prepaid taxis at the airport?",
+                answer:
+                    "Prepaid taxi services usually operate at arrivals, but confirm at the airport. Pre-booking through your hotel is also an option.",
+            },
+            {
+                question: "Can I stop on the way?",
+                answer:
+                    "Yes. Fort Kochi and Kumarakom are common stops if you have time. Tell your driver when you book.",
+            },
+            {
+                question: "How much luggage can a taxi carry?",
+                answer:
+                    "A standard sedan fits two large bags and a few small ones. Tell the driver your luggage and group size when you book, so they send a larger car if needed.",
             },
         ],
         updated: "2026-10-24",

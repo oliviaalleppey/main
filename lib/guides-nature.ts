@@ -10,37 +10,86 @@ export const NATURE_GUIDES: Guide[] = [
         description:
             "A houseboat cruise in Alleppey: day cruise or overnight, what is included, meals, routes on Vembanad Lake and how to choose a good operator.",
         intro:
-            "A houseboat, or kettuvallam, is the best-known way to see the Alleppey backwaters. Here is how the experience works and how to plan it.",
+            "A houseboat, or kettuvallam, is the image most people have of Alleppey: a long, low boat with a curved roof of woven palm, moving slowly through green water. Traditionally these boats carried rice and spices. Today they carry guests, and a good cruise is one of the most relaxing days you can have in Kerala. A bad one is crowded, hot and overpriced, so it pays to know what you are buying. This guide explains how cruises work and how to choose.",
         sections: [
+            {
+                heading: "What a houseboat is, and what it is not",
+                paragraphs: [
+                    "A kettuvallam is a flat-bottomed boat built from jackwood planks lashed together with coir rope, with a roof of bamboo and palm. Modern boats keep the shape but add comforts: a lounge and dining area, one or more bedrooms with bathrooms, a small kitchen and often a sun deck. Most are powered by a motor and steered by a crew of two or three, including a cook.",
+                    "A houseboat is not a hotel room that floats. It moves slowly, has limited space and power, and the experience is about the water, not the facilities. Go with that expectation and you will enjoy it far more.",
+                ],
+            },
             {
                 heading: "Day cruise or overnight",
                 paragraphs: [
-                    "A day cruise usually runs from late morning to late afternoon and includes lunch. An overnight cruise adds dinner, a night moored on the water and breakfast.",
-                    "Overnight cruises feel special but are slower paced. Many guests do a day cruise and sleep in a hotel.",
+                    "A day cruise usually leaves in late morning and returns in late afternoon. Lunch is cooked on board, and you spend the hours on the open lake and the larger canals. An overnight cruise adds a night moored on the water, dinner, and breakfast the next morning.",
+                    "Overnight cruises feel special but can be hot and mosquito-prone in the warmer months, and most boats stop sailing around sunset. Many guests prefer a day cruise followed by a night in a comfortable hotel, and that is the plan we usually suggest. If you do choose to sleep on board, check that the boat has air conditioning that works through the night, since that is often limited by the generator.",
                 ],
             },
             {
-                heading: "What is on board",
+                heading: "What is usually included",
                 paragraphs: [
-                    "Expect a lounge and dining area, one or more bedrooms and a crew who cook Kerala meals. Ask what is included, including drinking water, snacks and any extra charges.",
+                    "Prices usually cover the boat, the crew, meals, drinking water and sometimes snacks. They often do not cover alcohol, extra fuel for longer routes or tips. Ask for an itemised price in advance. Ask how many hours you will actually be sailing, since boats are typically moored for part of any cruise.",
+                    "Meals are Kerala home cooking: rice, fish or vegetable curries, thoran, pickles and fried fish. Mention dietary needs when you book. Vegetarian meals are easy to arrange.",
                 ],
             },
             {
-                heading: "Choosing an operator",
+                heading: "Where the boat goes",
                 paragraphs: [
-                    "Look for recent reviews, clear pricing and licensed boats. Avoid very cheap offers that cut corners on food or safety.",
-                    "Our reservations team can help point you to a reliable option.",
+                    "Most routes run through Vembanad Lake, the large brackish lake that stretches along the coast, and into canals through Kuttanad, the rice-growing region around Alleppey. Houseboats are too wide for the narrowest canals, so they stay on the larger waterways. For the smaller ones, add a canoe tour. Ask your operator which route they will follow and where they will stop.",
+                ],
+            },
+            {
+                heading: "How to choose a good operator",
+                paragraphs: [
+                    "Look for recent reviews, clear pricing and boats that are licensed and in good repair. Check that the boat has life jackets and a trained crew. Be wary of prices that are far lower than the rest, which usually mean smaller boats, limited meals or hidden extras. If you are staying at a hotel, ask the front desk or reservations team for a recommendation, since they usually know which operators are reliable.",
+                    "If you can, look at the boat before you commit. A day cruise on a poorly maintained boat is a long day.",
+                ],
+            },
+            {
+                heading: "Best time of day and year",
+                paragraphs: [
+                    "October to March is the best season: dry, calm and comfortable. Mornings and late afternoons are cooler and have the best light. The monsoon, June to September, can mean heavy rain and some cancellations, but also very green scenery and lower prices. Weekends and the festive season from Christmas to New Year are the busiest, so book ahead.",
+                ],
+            },
+            {
+                heading: "A simple plan we recommend",
+                paragraphs: [
+                    "Stay at a lakeside hotel, book a morning houseboat cruise with lunch on board, and finish the afternoon with a canoe ride through a village canal. Return for a spa treatment and dinner. You get the best of both boats and a comfortable bed.",
+                ],
+            },
+            {
+                heading: "Safety and etiquette on board",
+                paragraphs: [
+                    "Wear a life jacket when the crew advises it, and keep children close to the centre of the boat. Do not litter in the water, and avoid loud music, since the backwaters are also people's homes. Tip the crew if the service was good, as a small gesture goes a long way.",
                 ],
             },
         ],
         faqs: [
             {
                 question: "Is a houseboat day cruise worth it?",
-                answer: "Yes. It shows you the open lake and the village canals without a night on the boat.",
+                answer:
+                    "Yes. It shows you the open lake, the canals and the rice fields in a relaxed way, without the heat and noise of a night on the boat.",
             },
             {
                 question: "Do houseboats run in the monsoon?",
-                answer: "Many do, but heavy rain can stop sailing. Keep your plans flexible.",
+                answer:
+                    "Many do, but heavy rain and wind can stop sailing. Keep your plans flexible and ask the operator on the morning.",
+            },
+            {
+                question: "How long is a day cruise?",
+                answer:
+                    "Usually five to seven hours, including a lunch stop. Confirm the route and the sailing time when you book.",
+            },
+            {
+                question: "Is it safe with children?",
+                answer:
+                    "Yes, with life jackets and supervision. Ask the operator to provide child-sized life jackets.",
+            },
+            {
+                question: "Should I sleep on the houseboat?",
+                answer:
+                    "It is a memorable experience, but many guests prefer a day cruise and a comfortable hotel at night. Decide based on your tolerance for heat, space and mosquitoes.",
             },
         ],
         updated: "2026-12-10",
