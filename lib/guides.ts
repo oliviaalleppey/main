@@ -12,14 +12,17 @@ import { PLAN_GUIDES } from "./guides-plan";
 import { NATURE_GUIDES } from "./guides-nature";
 import { CULTURE_GUIDES } from "./guides-culture";
 import { STAY_GUIDES } from "./guides-stay";
+import { MORE_GUIDES } from "./guides-more";
+import { STORY_GUIDES } from "./guides-stories";
 
-export type GuideCategory = "Plan your trip" | "Backwaters & nature" | "Culture & food" | "Stay at Olivia";
+export type GuideCategory = "Plan your trip" | "Backwaters & nature" | "Culture & food" | "Stay at Olivia" | "Stories";
 
 export const GUIDE_CATEGORIES: GuideCategory[] = [
     "Plan your trip",
     "Backwaters & nature",
     "Culture & food",
     "Stay at Olivia",
+    "Stories",
 ];
 
 export type GuideSection = { heading: string; paragraphs: string[] };
@@ -564,6 +567,8 @@ export const GUIDES: Guide[] = [
     ...NATURE_GUIDES,
     ...CULTURE_GUIDES,
     ...STAY_GUIDES,
+    ...MORE_GUIDES,
+    ...STORY_GUIDES,
 ];
 
 /** False before a guide's `publishAt` and after its `expires`. */

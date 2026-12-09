@@ -30,3 +30,10 @@ Each post links to same-category posts and ends in a CTA to rooms, dining, welln
 4. Add real photos to each guide page (none yet) and write alt text.
 5. Pick 5 posts a month to expand to 800+ words.
 6. Check after 4 weeks: Search Console, impressions per guide; double down on what shows up.
+
+## Batch 2 (2026-12-10): stories and more practical posts
+- 13 "Stories" (narrative: snake boat crews, kettuvallam, Pathiramanal legend, Nehru Trophy origin, coir, Kuttanad bunds, Onam, karimeen, lighthouse, monsoon, Finishing Point) in `lib/guides-stories.ts`.
+- 18 practical posts (solo, friends, toddlers, business, comparisons, budget, health, romantic...) in `lib/guides-more.ts`.
+- Scheduled Mon/Wed/Fri 09:00 IST from 5 Mar to 14 May 2027, two practical posts then one story.
+- These are short drafts (about 200-300 words). Expand the ones that earn impressions.
+- Stories use general, widely known history and custom, with no invented people or quotes. Check dates and details (e.g. lighthouse, Nehru 1952 visit) before relying on them.
