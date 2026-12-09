@@ -417,37 +417,117 @@ export const PLAN_GUIDES: Guide[] = [
         description:
             "Practical Alleppey travel tips: when to go, how many days, what to book ahead, getting around, what to wear and common mistakes to avoid on your first visit.",
         intro:
-            "Alleppey is easy to enjoy, but a few simple choices make a big difference. These are the tips we give first-time guests.",
+            "Alleppey is easy to enjoy, but a handful of simple choices make a big difference to a first visit. These are the tips we give guests before they arrive, from when to come and how long to stay to how to get around, what to wear and what to book in advance.",
         sections: [
             {
-                heading: "Before you go",
+                heading: "When to go and how long to stay",
                 paragraphs: [
-                    "Visit between October and March for the best weather. Book rooms and cruises ahead for December to February and for festival weekends.",
-                    "Two to three nights is the sweet spot. Fewer feels rushed, and more is easy if you add day trips.",
+                    "Visit between October and March for the best weather. December to February is the busiest, so book rooms and cruises well ahead, and again for festival weekends and the Nehru Trophy Boat Race in August. Two to three nights is the sweet spot: fewer feels rushed, and more is easy if you add day trips.",
                 ],
             },
             {
-                heading: "On the ground",
+                heading: "Where to stay",
                 paragraphs: [
-                    "Auto-rickshaws and taxis are the easiest way around town. Agree on a fare or insist on the meter before you set off.",
-                    "Dress for heat and humidity: light cotton, a hat and sun protection. Carry modest clothing for temple visits.",
+                    "The Punnamada lakeshore puts you at the water and close to many cruise departure points, away from the traffic of the town. A hotel with a pool and a restaurant on site makes the hot afternoons easier. Ask whether your room faces the lake, since the view is the main reason to pay more.",
+                ],
+            },
+            {
+                heading: "Getting around",
+                paragraphs: [
+                    "Auto-rickshaws and taxis are the easiest way around town. Agree on a fare or insist on the meter before you set off. For temples south of town or beaches north of it, hire a taxi for the half or full day. Public boats run on some routes through the backwaters and are slow, cheap and a good way to see daily life.",
+                ],
+            },
+            {
+                heading: "What to wear and carry",
+                paragraphs: [
+                    "Wear light, breathable clothes, a hat and sun protection, and carry water. Pack a modest cover-up for temples and churches, and shoes that are easy to take off. Insect repellent is useful in the evening near water, and a light rain jacket helps in the monsoon.",
+                ],
+            },
+            {
+                heading: "Cruises and bookings",
+                paragraphs: [
+                    "Book your room and cruise first, since they sell out. Ask what is included in a cruise, including food, water and fuel, and agree the duration in advance. A short canoe ride on a village canal is a good addition to a houseboat day. Compare a few options, but avoid prices that look far lower than the rest, which often mean cut corners.",
+                ],
+            },
+            {
+                heading: "Food and health",
+                paragraphs: [
+                    "Try the local dishes: karimeen pollichathu, fish curry, appam with stew and puttu with kadala curry. Drink bottled or filtered water, eat at busy places and ask for less spice if you are not used to chilli. Carry repellent and basic medicines, and rest in the heat of the day.",
                 ],
             },
             {
                 heading: "Common mistakes",
                 paragraphs: [
-                    "Trying to see too much, booking a cruise on the day with no flexibility, and ignoring the midday heat are the usual ones. Build in rest, and book the experience you care about most first.",
+                    "Trying to see too much, booking a cruise on the day with no flexibility and ignoring the midday heat are the usual ones. Build in rest, book the experience you care about most first and leave a gap in every day.",
+                ],
+            },
+            {
+                heading: "Money and communication",
+                paragraphs: [
+                    "Cards are accepted at hotels and larger restaurants, but small shops, autos and local boatmen often prefer cash. Carry small notes, and use ATMs in town. A local SIM card or an eSIM keeps you connected, and mobile coverage is generally good around Alleppey, though signal can weaken on parts of the backwaters.",
+                ],
+            },
+            {
+                heading: "Respecting local customs",
+                paragraphs: [
+                    "Dress modestly at temples and churches, ask before photographing people and remove your shoes where required. Keep voices low in villages and avoid littering on the water. Small acts of respect are noticed and appreciated.",
+                ],
+            },
+            {
+                heading: "A simple first-day plan",
+                paragraphs: [
+                    "Arrive by midday, check in, have lunch and rest in the heat. In the late afternoon, take a short boat ride or a walk along the lakeshore and watch the sunset. Have an early dinner and keep the cruise for the next morning. This gentle start helps you adjust to the heat and the pace, and it means the big outing happens when you are fresh.",
+                ],
+            },
+            {
+                heading: "Travelling with children or older relatives",
+                paragraphs: [
+                    "Choose a hotel with a lift and a pool, keep outings short and carry water and snacks. Book a taxi for longer trips, and avoid the middle of the day. Tell the hotel about dietary needs and any mobility needs in advance, and ask for a room close to the lobby and the restaurant.",
+                ],
+            },
+            {
+                heading: "Using your hotel well",
+                paragraphs: [
+                    "Hotel teams know the area and can arrange transfers, cruises, treatments and tables. Tell them what you like and how much time you have, and ask for advice on timings, since they know when the lake is calm, when the beach is busy and which operators are reliable.",
+                ],
+            },
+            {
+                heading: "Final checklist",
+                paragraphs: [
+                    "Book the room and the cruise, arrange transfers, pack light clothes, sun protection and repellent, carry some cash, and keep the first afternoon free. With those done, the rest of the trip tends to look after itself.",
                 ],
             },
         ],
         faqs: [
             {
                 question: "Is Alleppey safe for tourists?",
-                answer: "Yes, it is a popular and welcoming destination. Use the usual care with belongings and agree prices in advance.",
+                answer:
+                    "Yes, it is a popular and welcoming destination. Use the usual care with belongings and agree prices in advance.",
             },
             {
                 question: "What should I wear?",
-                answer: "Light, breathable clothes, plus something modest for temples and a layer for air-conditioned rooms.",
+                answer:
+                    "Light, breathable clothes, plus something modest for temples and a layer for air-conditioned rooms.",
+            },
+            {
+                question: "How do I get around?",
+                answer:
+                    "Autos and taxis in town, a hired taxi for longer trips and boats on the water.",
+            },
+            {
+                question: "What is the best time of year?",
+                answer:
+                    "October to March, with December to February the busiest.",
+            },
+            {
+                question: "How many days should I stay?",
+                answer:
+                    "Two to three nights is ideal for a first visit.",
+            },
+            {
+                question: "Do I need cash?",
+                answer:
+                    "Carry some cash for small purchases, autos and tips, since not every place takes cards.",
             },
         ],
         updated: "2026-12-11",

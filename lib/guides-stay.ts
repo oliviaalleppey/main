@@ -161,35 +161,105 @@ export const STAY_GUIDES: Guide[] = [
         description:
             "A guide to Ayurveda and spa treatments in Alleppey: abhyanga, shirodhara, how long to book and what to know before your first session at Olivia Alleppey.",
         intro:
-            "Ayurveda is Kerala's traditional system of medicine, and a treatment is a natural fit for a stay on the backwaters.",
+            "Ayurveda is Kerala's traditional system of medicine, and a treatment is a natural fit for a stay on the backwaters. A massage after a day on the water is pleasant on its own, but a little knowledge helps you choose the right treatment and get more from it. This guide explains the common treatments, how long to book, what to expect and what to tell your therapist.",
         sections: [
+            {
+                heading: "What Ayurveda is",
+                paragraphs: [
+                    "Ayurveda is an ancient system of health that aims to balance the body through diet, herbal medicine, massage and lifestyle. Kerala is known for its Ayurvedic tradition, and many hotels and centres offer treatments. A visit does not need to be medical: for many visitors, it is a relaxing massage with warm herbal oils.",
+                ],
+            },
             {
                 heading: "Common treatments",
                 paragraphs: [
-                    "Abhyanga is a full-body oil massage. Shirodhara is a stream of warm oil poured on the forehead. Longer programmes such as panchakarma are cleansing courses taken over several days under supervision.",
+                    "Abhyanga is a full-body massage with warm, herb-infused oil, done with long, rhythmic strokes. Shirodhara is a treatment in which a steady stream of warm oil is poured over the forehead, and many people find it deeply calming. Njavarakizhi uses warm rice poultices to massage the body, and pizhichil involves warm oil poured over the body while it is massaged. Longer programmes such as panchakarma are cleansing courses taken over several days under a doctor's supervision.",
                 ],
             },
             {
                 heading: "How long to book",
                 paragraphs: [
-                    "A single treatment takes about an hour. If you want a more thorough experience, plan a few days. Book ahead in peak season.",
+                    "A single treatment usually takes an hour to ninety minutes. If you want a thorough experience, plan a series over several days, ideally with a day of rest between sessions. A short stay allows one or two treatments, and a week or more suits a full programme. Book ahead in peak season, since the best slots go first.",
                 ],
             },
             {
                 heading: "Before your session",
                 paragraphs: [
-                    "Tell the therapist about any health conditions, pregnancy or allergies. Avoid heavy meals just before. Olivia Alleppey has a spa, a fitness centre and an indoor atrium pool.",
+                    "Tell the therapist about any health conditions, allergies, pregnancy, skin problems or recent surgery. Avoid heavy meals just before a treatment, and drink water afterwards. Oil can stain clothing, so wear something you do not mind getting marked, and expect to be given disposable or cotton garments.",
+                ],
+            },
+            {
+                heading: "The monsoon connection",
+                paragraphs: [
+                    "Many Ayurvedic centres describe the monsoon as the traditional season for treatments, when the cooler, damp weather is thought to suit the body's response to therapy. It is also the quiet season for visitors, so appointments are easier to find. In peak season the same treatments are available, and booking ahead matters more.",
+                ],
+            },
+            {
+                heading: "Spa and wellness beyond Ayurveda",
+                paragraphs: [
+                    "Alongside traditional treatments, spas offer massages, facials and body treatments. Olivia Alleppey has a spa, a fitness centre and an indoor atrium pool, so you can combine a treatment with a swim and a light meal. Ask the spa team about packages and couples' treatments.",
+                ],
+            },
+            {
+                heading: "Who should be careful",
+                paragraphs: [
+                    "Speak to a doctor first if you are pregnant, have a heart condition, high blood pressure, a skin condition or are on regular medication. A reputable spa will ask about your health before a treatment, and will adapt or decline a treatment if it is not suitable.",
+                ],
+            },
+            {
+                heading: "What a typical treatment is like",
+                paragraphs: [
+                    "You arrive, fill in a short health form and change into a cotton garment. The therapist warms the oil, often chosen to suit your needs, and begins with slow, rhythmic strokes. Many treatments are done by two therapists working in sync. At the end you rest for a few minutes, and you may be offered a herbal tea or a warm bath. Avoid strenuous activity for the rest of the day.",
+                ],
+            },
+            {
+                heading: "Making the most of your stay",
+                paragraphs: [
+                    "Plan your treatment for late morning or early afternoon, so you can rest afterwards. Combine it with a swim, a light vegetarian meal and an early night. If you are staying several days, book your treatments across the stay instead of all at once.",
+                ],
+            },
+            {
+                heading: "Choosing a place for treatment",
+                paragraphs: [
+                    "Look for a spa or centre with trained therapists, clean treatment rooms and clear information about each treatment. Ask whether a doctor is available for longer programmes. If the staff ask about your health before starting, that is a good sign. A hotel spa is convenient for short treatments, and a dedicated Ayurvedic centre may suit a longer programme.",
+                ],
+            },
+            {
+                heading: "Food and rest during a programme",
+                paragraphs: [
+                    "Ayurveda pays close attention to food. During a programme you may be advised to eat light, warm, freshly cooked meals, avoid very cold drinks and keep to regular times. Rest is part of the treatment, so keep your schedule free. Even in a short stay, a light dinner and an early night after a treatment make a real difference.",
                 ],
             },
         ],
         faqs: [
             {
                 question: "Is Ayurveda safe for everyone?",
-                answer: "Not always. Speak to a doctor first if you are pregnant or have a medical condition.",
+                answer:
+                    "Not always. Speak to a doctor first if you are pregnant or have a medical condition.",
             },
             {
                 question: "Can I book a treatment on arrival?",
-                answer: "Often, but it is better to book ahead, especially in the busy season.",
+                answer:
+                    "Often, but it is better to book ahead, especially in the busy season.",
+            },
+            {
+                question: "What is shirodhara?",
+                answer:
+                    "A treatment where a steady stream of warm oil is poured over the forehead. Many people find it very calming.",
+            },
+            {
+                question: "How many treatments should I book?",
+                answer:
+                    "One or two for a short stay. A series over several days gives a fuller effect.",
+            },
+            {
+                question: "What should I wear?",
+                answer:
+                    "Wear something you do not mind getting oily, and expect to be given a cotton garment.",
+            },
+            {
+                question: "Are Ayurvedic oils safe for sensitive skin?",
+                answer:
+                    "Tell the therapist about any allergies or sensitivities, and ask for a patch test if needed.",
             },
         ],
         updated: "2026-12-18",
@@ -204,35 +274,113 @@ export const STAY_GUIDES: Guide[] = [
         description:
             "Plan a destination wedding in Alleppey: venues, backwater settings, guest rooms, catering and the best season. A guide from Olivia Alleppey.",
         intro:
-            "Alleppey offers a setting few cities can: backwater views, mild winter weather and a venue that can host hundreds. This guide covers the basics.",
+            "Alleppey offers something few wedding destinations can: backwater views, mild winter weather and venues that can host hundreds of guests. It is also easy to reach, with Kochi airport about two hours away. This guide covers the practical questions couples ask when they start planning, from the best season to venues, guest rooms, catering and what to ask before you commit.",
         sections: [
             {
                 heading: "Choosing the season",
                 paragraphs: [
-                    "November to February has the best weather. It is also the busiest, so book your date and rooms as early as you can.",
+                    "November to February has the best weather: dry, comfortable and calm. It is also the busiest time for hotels and venues, so book your date and room block as early as you can, ideally six to twelve months ahead. The monsoon, June to September, can mean heavy rain, so plan an indoor option and keep a flexible schedule for outdoor events.",
                 ],
             },
             {
-                heading: "Venue and rooms",
+                heading: "Choosing a venue",
                 paragraphs: [
-                    "Olivia Alleppey has backwater-facing lawns and a Grand Ballroom for up to 550 guests. Block rooms for family and out-of-town guests early.",
+                    "Think about the size of your guest list, whether you want an indoor or outdoor ceremony and how much of the setting you want in your photographs. Olivia Alleppey offers backwater-facing lawns and a Grand Ballroom for up to 550 guests, so you can host a ceremony outdoors and a reception indoors in one property. Ask for a site visit, and see the space at the time of day you plan to use it.",
                 ],
             },
             {
-                heading: "Planning support",
+                heading: "Rooms for your guests",
                 paragraphs: [
-                    "Ask for a site visit and a dedicated planner. Confirm catering, decor, licences, music timings and a plan for rain before you commit.",
+                    "Most couples block a number of rooms for family and out-of-town guests. Ask about group rates, how many rooms the hotel can hold for you, the release date for unsold rooms and the cancellation terms. Plan arrival and departure days, since many guests will want to add a night on the backwaters.",
+                ],
+            },
+            {
+                heading: "Food and catering",
+                paragraphs: [
+                    "Kerala weddings often include a vegetarian sadya on banana leaf, and many couples add a mix of Kerala and international dishes. Ask about tasting sessions, dietary needs, alcohol rules and service times. A hotel with its own kitchens and restaurants can handle a long programme of events more easily than a venue that brings in outside caterers.",
+                ],
+            },
+            {
+                heading: "Planning and support",
+                paragraphs: [
+                    "A dedicated planner makes a big difference for a destination wedding. Ask who will coordinate decor, music, licences and vendors, and who is on site on the day. Confirm timings for loud music and for events that run late, since local rules apply.",
+                ],
+            },
+            {
+                heading: "Beyond the wedding day",
+                paragraphs: [
+                    "Guests enjoy having something to do before and after. A backwater cruise, a spa afternoon or a group dinner by the lake turns a wedding into a short holiday. Plan one or two optional activities, and leave free time.",
+                ],
+            },
+            {
+                heading: "Questions to ask before you book",
+                paragraphs: [
+                    "What is the total cost, and what is included? What is the plan for rain? How many guests can the outdoor and indoor spaces take? What are the rules for decor, fireworks and music? What is the payment schedule and the cancellation policy? Get the answers in writing.",
+                ],
+            },
+            {
+                heading: "A sample timeline",
+                paragraphs: [
+                    "Twelve months before: choose the date and venue and block rooms. Six months before: confirm catering, decor and entertainment, and send save-the-dates. Three months before: finalise the guest list, travel and the schedule of events. One month before: confirm every vendor, do a final walk-through and prepare a wet-weather plan. On the day: have a coordinator on site so that you can enjoy it.",
+                    "Keep a shared checklist with the hotel and the planner, and confirm each item in writing.",
+                ],
+            },
+            {
+                heading: "Weather and a rain plan",
+                paragraphs: [
+                    "Even in the dry season, a shower can pass through. Ask where an outdoor ceremony would move if it rains, and how quickly the team can set up an indoor option. A good plan means rain is a small change, not a crisis.",
+                ],
+            },
+            {
+                heading: "Guest experience and logistics",
+                paragraphs: [
+                    "Share a simple guide with guests: how to reach Alleppey from Kochi airport, the dress code for each event, the weather, and what to do in free time. Arrange airport or station transfers on arrival days, since guests arrive in waves. Provide a welcome note and a contact number for questions. Small touches like these make a destination wedding feel organised and warm.",
+                    "Think about elderly guests and children as well, with easy access, rest areas, plain food options and a quiet space away from loud music.",
+                ],
+            },
+            {
+                heading: "Budget and decisions that matter",
+                paragraphs: [
+                    "The biggest cost drivers are the guest count, the catering, the decor and the number of events. Decide early what matters most to you, such as the setting, the food or the photographs, and spend there. Ask for an itemised quote, and keep a reserve of around ten percent for changes.",
+                ],
+            },
+            {
+                heading: "Legal and practical paperwork",
+                paragraphs: [
+                    "Check the rules for marriage registration, any permits for decor, music and fireworks, and any requirements for foreign guests or couples. Ask the venue which permits it handles and which are your responsibility, and start the paperwork early.",
                 ],
             },
         ],
         faqs: [
             {
                 question: "How far ahead should I book?",
-                answer: "Six to twelve months for peak-season dates is sensible.",
+                answer:
+                    "Six to twelve months for peak-season dates is sensible.",
             },
             {
                 question: "Can I hold both indoor and outdoor ceremonies?",
-                answer: "Yes. Ask about the lawns and the ballroom, and plan an indoor fallback.",
+                answer:
+                    "Yes. Ask about the lawns and the ballroom, and plan an indoor fallback.",
+            },
+            {
+                question: "What is the best season for a wedding?",
+                answer:
+                    "November to February, for dry and comfortable weather.",
+            },
+            {
+                question: "How many guests can the Grand Ballroom hold?",
+                answer:
+                    "Up to 550 guests at Olivia Alleppey.",
+            },
+            {
+                question: "Can I arrange a site visit?",
+                answer:
+                    "Yes. Contact the events team to arrange one.",
+            },
+            {
+                question: "Do you offer packages?",
+                answer:
+                    "Ask the events team about current packages and what each includes.",
             },
         ],
         updated: "2026-12-10",

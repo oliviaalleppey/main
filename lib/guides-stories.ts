@@ -14,43 +14,101 @@ export const STORY_GUIDES: Guide[] = [
         description:
             "How Alleppey's village crews train and row the long snake boats, chundan vallams, with songs, rhythm and months of practice before race day on the lake.",
         intro:
-            "Every August, more than a hundred men can sit in a single boat, row in perfect time and still hear the song that keeps them together. The snake boat, or chundan vallam, is one of the great sights of Kerala, and the story behind it begins long before the race.",
+            "Every August, more than a hundred men can sit in a single boat, row in perfect time and still hear the song that keeps them together. The snake boat, or chundan vallam, is one of the great sights of Kerala, and the story behind it begins long before the race. It is a story of villages, rhythm and a year-round devotion to something that lasts only a few minutes on the water.",
         sections: [
             {
                 heading: "A boat that belongs to a village",
                 paragraphs: [
-                    "A snake boat is not a sporting club's property. It belongs to a village, a temple or a community, and the crew is drawn from the families who live around it. The boats are very long, with a high curving stern that rises like a hood, which gives them their name.",
-                    "Crews are large. A typical boat carries rowers, a few singers who set the rhythm and steersmen at the back. Exact numbers vary from boat to boat and race to race.",
+                    "A snake boat is not a sporting club's property. It belongs to a village, a temple or a community, and the crew is drawn from the families who live around it. The boats are very long, with a high, curving stern that rises like a hood, which gives them their name. They are built of wood by specialist carpenters and treated with oils to keep the hull smooth and watertight.",
+                    "Crews are large. A typical boat carries many rowers, a few singers who set the rhythm and steersmen at the back. Exact numbers vary from boat to boat and from race to race.",
                 ],
             },
             {
                 heading: "Months of practice",
                 paragraphs: [
-                    "Training starts weeks or months before the season. Rowers practise their stroke together on the water until the paddles enter and leave at the same instant. A boat that is out of rhythm loses speed, and a crew that rows well can look almost like one body.",
-                    "Many crews also follow rituals, including blessings before launching a boat, and the boats are cared for with great attention between seasons.",
+                    "Training starts weeks or months before the season. Rowers practise their stroke together on the water until the paddles enter and leave at the same instant. A boat that is out of rhythm loses speed, and a crew that rows well can look almost like a single body. Practice is often held in the early morning, before the heat and before the day's work begins.",
+                    "Many crews also follow rituals, including blessings before a boat is launched for the season. Between seasons, boats are kept covered and cared for with great attention.",
                 ],
             },
             {
                 heading: "The songs",
                 paragraphs: [
-                    "Boat songs, called vanchippattu, are sung in time with the stroke. They are not for entertainment alone: the beat keeps the crew together and lifts their spirits as the boat reaches the final stretch.",
+                    "Boat songs, called vanchippattu, are sung in time with the stroke. They are not for entertainment alone: the beat keeps the crew together and lifts their spirits as the boat approaches the final stretch. The songs have been passed on over generations, and many are sung in the Malayalam language with a call-and-response pattern between the singers and the rowers.",
+                ],
+            },
+            {
+                heading: "Race day on the lake",
+                paragraphs: [
+                    "On race day, the boats gather in lines and move to the start in heats. At the signal, the crew bursts into motion, and the boat seems to lift from the water. The noise of the crowd, the drums and the singing carry across the lake, and the finish is decided by fractions of a second. The winning crew is celebrated by their whole village.",
+                ],
+            },
+            {
+                heading: "What it means locally",
+                paragraphs: [
+                    "For the people of the villages, the race is as much about pride as about winning. A good season is talked about for years, and the crews are known by their boats and their villages. It is a community event, and spectators are welcome to share in it.",
                 ],
             },
             {
                 heading: "Seeing it for yourself",
                 paragraphs: [
-                    "The Nehru Trophy Boat Race on Punnamada Lake is the best-known race, usually held in August. Olivia Alleppey stands at Finishing Point, where the race ends. Check the date each year with the organisers or Kerala Tourism.",
+                    "The Nehru Trophy Boat Race on Punnamada Lake is the best-known race, usually held in August. Olivia Alleppey stands at Finishing Point, where the race ends. Check the date each year with the organisers or Kerala Tourism, and book your room early.",
+                ],
+            },
+            {
+                heading: "A day in the life of a rower",
+                paragraphs: [
+                    "A rower's day often starts before dawn with practice on the water, followed by a normal day's work as a farmer, fisherman, labourer or student, then another session in the evening. In the weeks before a race, the routine tightens, with attention to food, rest and teamwork. It is demanding, and the shared effort builds close bonds between the members of a crew.",
+                ],
+            },
+            {
+                heading: "Other races across the backwaters",
+                paragraphs: [
+                    "Alongside the Nehru Trophy, races are held on rivers and lakes across the region in the monsoon and Onam season. The Champakulam Moolam race is among the oldest. Each has its own crews, songs and customs, and visitors are usually welcome to watch from the banks.",
+                ],
+            },
+            {
+                heading: "The boats themselves",
+                paragraphs: [
+                    "A snake boat can be around a hundred feet long, built from several planks of local wood and shaped to a slim, graceful hull. The tall stern is sometimes decorated, and the boat is often named after its village. Builders and owners take great care, and a boat can be handed down through generations.",
+                ],
+            },
+            {
+                heading: "Why it still matters",
+                paragraphs: [
+                    "In a time when most travel is quick, a snake boat race is a reminder of a different kind of speed, one built from teamwork, rhythm and shared effort. That is why it still draws crowds, and why the memory stays with visitors long after they leave.",
                 ],
             },
         ],
         faqs: [
             {
                 question: "What is a chundan vallam?",
-                answer: "A long snake boat with a raised stern, rowed by a large crew in the backwater boat races of Kerala.",
+                answer:
+                    "A long snake boat with a raised stern, rowed by a large crew in the backwater boat races of Kerala.",
             },
             {
                 question: "Where can I watch a snake boat race?",
-                answer: "The Nehru Trophy Boat Race on Punnamada Lake is the best known. Other races are held across the backwaters in the monsoon and Onam season.",
+                answer:
+                    "The Nehru Trophy Boat Race on Punnamada Lake is the best known. Other races are held across the backwaters in the monsoon and Onam season.",
+            },
+            {
+                question: "What are vanchippattu?",
+                answer:
+                    "Boat songs sung in time with the stroke to keep the crew together.",
+            },
+            {
+                question: "How long do crews train?",
+                answer:
+                    "Weeks or months before the season, practising their stroke together.",
+            },
+            {
+                question: "Can visitors watch crews practise?",
+                answer:
+                    "Sometimes, on the water in the weeks before a race. Ask your hotel or a local boatman.",
+            },
+            {
+                question: "Can I see a snake boat up close?",
+                answer:
+                    "Sometimes, at their moorings in the months before the season. Ask your hotel or a local boatman.",
             },
         ],
         updated: "2027-03-10",
@@ -65,42 +123,106 @@ export const STORY_GUIDES: Guide[] = [
         description:
             "The story of the kettuvallam, Kerala's traditional rice boat: jackwood planks tied with coir rope, a roof of palm and a design that became the houseboat.",
         intro:
-            "Long before it carried guests, the kettuvallam carried rice. The name means a boat of tied pieces, and tradition says the early boats held together without a single nail.",
+            "Long before it carried guests, the kettuvallam carried rice. The name means a boat of tied pieces, and tradition says the early boats held together without a single nail. The story of how it was built, how it worked and how it became the houseboats of today is a story of a craft that adapted to a changing world.",
         sections: [
             {
                 heading: "How the boat is built",
                 paragraphs: [
-                    "Boatbuilders shape planks from jackwood and join them with coir rope, the strong fibre spun from coconut husk. The hull is then coated with a dark resin traditionally made from cashew-nut oil, which seals the wood against water.",
+                    "Boatbuilders shape planks from jackwood and join them with coir rope, the strong fibre spun from coconut husk. The planks are fitted edge to edge and lashed together through holes in the wood, so the hull flexes slightly instead of cracking. The hull is then coated with a dark resin traditionally made from cashew-nut oil, which seals the wood against water and helps it last.",
                     "A roof of bamboo and woven palm leaf goes over the top. The result is light, flexible and easy to repair, and it has survived in the backwaters for generations.",
                 ],
             },
             {
                 heading: "A working boat",
                 paragraphs: [
-                    "Kettuvallams once carried rice, spices and other goods through the canals of Kuttanad, long before roads linked every village. They were the lorries of the backwaters, poled and later powered along the same canals that still thread the region.",
+                    "Kettuvallams once carried rice, spices and other goods through the canals of Kuttanad, long before roads linked every village. They were the lorries of the backwaters, poled and later powered along the same canals that still thread the region. Loads were heavy, and a boat could carry many tonnes of rice from the paddy fields to the markets and the port.",
                 ],
             },
             {
                 heading: "From cargo to cruise",
                 paragraphs: [
-                    "When roads and trucks took over cargo, some owners converted their boats to carry travellers. The conversion kept the old shape and added bedrooms, kitchens and a dining deck. That is how the modern houseboat came to be.",
+                    "When roads and trucks took over the cargo trade, some owners converted their boats to carry travellers. The conversion kept the old shape and added bedrooms, kitchens and a dining deck. That is how the modern houseboat came to be. Today, many houseboats are built new for tourism, but they follow the traditional shape and use traditional materials in parts.",
+                ],
+            },
+            {
+                heading: "The crew's skill",
+                paragraphs: [
+                    "A houseboat crew steers a heavy boat through narrow channels and around bends, often with only inches to spare. The skill is learned over years on the water. The cook, too, works in a tiny kitchen to produce full meals, and the crew's knowledge of the canals is what makes a cruise a pleasure.",
                 ],
             },
             {
                 heading: "What to look for",
                 paragraphs: [
-                    "If you take a cruise, look at the construction. Notice the curve of the roof, the rope work and the crew's skill in steering a heavy boat through narrow channels. It is a living craft, not a prop.",
+                    "If you take a cruise, look at the construction. Notice the curve of the roof, the rope work and the way the planks meet. Ask the crew about the boat, since many are proud of it and will happily explain. It is a living craft, not a prop.",
+                ],
+            },
+            {
+                heading: "Choosing a boat",
+                paragraphs: [
+                    "Choose a boat that is well kept, with a trained crew and life jackets on board. Ask what is included, and agree the route and the length of the cruise in advance. A good boat and a good crew turn a cruise into the highlight of a trip.",
+                ],
+            },
+            {
+                heading: "Why the materials work",
+                paragraphs: [
+                    "Jackwood is strong and resists water, coir rope is flexible and does not rot quickly in the damp, and the cashew resin seals the planks without making them brittle. The roof of palm and bamboo is light and keeps the interior cool. Together, these materials suit the humid, wet climate of the backwaters better than many modern ones, which is why the design has lasted.",
+                ],
+            },
+            {
+                heading: "Preserving the craft",
+                paragraphs: [
+                    "Skilled boatbuilders are fewer than they once were, and some builders now work mostly on houseboats for tourism. Choosing a boat that follows the traditional design and uses local craftsmanship helps keep the skills alive.",
+                ],
+            },
+            {
+                heading: "Life aboard in the past",
+                paragraphs: [
+                    "Families lived on board during long journeys, cooking in the small galley and sleeping under the palm roof. A trip through the canals could take days, with stops at villages to load and unload. The boats were as much homes as vehicles, and many of the customs of a houseboat cruise, such as the shared meal and the slow pace, come from that time.",
+                ],
+            },
+            {
+                heading: "Tips for your own cruise",
+                paragraphs: [
+                    "Ask the crew about the boat's history and construction, and ask to see the kitchen and the engine. Choose a day cruise if you want to see the boat in action, or an overnight if you want to experience life on board. Either way, take time to sit still and watch the water, since that is what the boat was always made for.",
+                ],
+            },
+            {
+                heading: "Looking after the backwaters",
+                paragraphs: [
+                    "The lakes and canals are home to fishermen, farmers and wildlife. Choose operators who dispose of waste properly, avoid single-use plastic, and keep noise down near villages. A cruise that respects the water is also a better cruise.",
                 ],
             },
         ],
         faqs: [
             {
                 question: "Is a kettuvallam built without nails?",
-                answer: "Traditionally the planks were lashed with coir rope. Modern houseboats may use some metal fittings.",
+                answer:
+                    "Traditionally the planks were lashed with coir rope. Modern houseboats may use some metal fittings.",
             },
             {
                 question: "What does kettuvallam mean?",
-                answer: "It means a boat of tied pieces, from the way it is built.",
+                answer:
+                    "It means a boat of tied pieces, from the way it is built.",
+            },
+            {
+                question: "What was the kettuvallam used for?",
+                answer:
+                    "Carrying rice, spices and other goods along the backwaters.",
+            },
+            {
+                question: "How old is the design?",
+                answer:
+                    "The design is traditional and generations old, though exact dates are hard to give.",
+            },
+            {
+                question: "Are today's houseboats traditional?",
+                answer:
+                    "Most follow the traditional shape and use palm and bamboo roofing, with modern fittings added for comfort.",
+            },
+            {
+                question: "Can I see boats being built?",
+                answer:
+                    "Sometimes, at boatyards around Alleppey. Ask your hotel or boatman.",
             },
         ],
         updated: "2027-03-17",
@@ -251,35 +373,105 @@ export const STORY_GUIDES: Guide[] = [
         description:
             "The story of the Nehru Trophy Boat Race, which began after Jawaharlal Nehru's 1952 visit to Alappuzha, and how it became Kerala's biggest boat race.",
         intro:
-            "The biggest boat race in Kerala owes its name to a visit. In 1952, India's first prime minister travelled to Alappuzha, and the town organised a race in his honour.",
+            "The biggest boat race in Kerala owes its name to a visit. In 1952, India's first prime minister travelled to Alappuzha, and the town organised a race in his honour. What began as a welcome has become an annual tradition that draws thousands of spectators to the shore of Punnamada Lake, and it is the reason many visitors plan their trip to Alleppey for August.",
         sections: [
             {
                 heading: "The visit",
                 paragraphs: [
-                    "Jawaharlal Nehru visited Kerala in 1952 and was taken on a boat through the backwaters near Alappuzha. A snake-boat race was arranged for his visit, and he was reportedly so impressed that he later sent a trophy for the winner.",
+                    "Jawaharlal Nehru visited Kerala in 1952 and was taken on a boat through the backwaters near Alappuzha. A snake-boat race was arranged on the water in his honour, with long boats and large crews rowing in time to boat songs. The story goes that he was so impressed by the spectacle that he later sent a trophy for the winner. The details are retold in different ways, but the outline is widely accepted.",
                 ],
             },
             {
                 heading: "From a gift to a tradition",
                 paragraphs: [
-                    "The race, held on Punnamada Lake, grew into an annual event. The trophy, a silver replica of a snake boat, gave the race its name, and the winning crew receives it each year.",
+                    "The race moved to Punnamada Lake, where a course was set and heats were arranged. The trophy, a silver replica of a snake boat, gave the race its name, and the winning crew receives it each year. Over the decades the race grew from a local event into a major event on the Kerala calendar, with large crowds, organised stands and television coverage.",
                 ],
             },
             {
-                heading: "The race today",
+                heading: "The boats and the crews",
                 paragraphs: [
-                    "It is usually held in August, with heats and a final at the finishing point. Dates are set each year by the organisers. Olivia Alleppey stands on Punnamada, close to where the race ends.",
+                    "The boats are chundan vallams, long snake boats with a raised, curved stern. Each is owned by a village or community, and the crews are drawn from the families who live around it. A crew includes many rowers, a few singers who set the rhythm and steersmen at the back. Crews train for weeks or months before the race, and the songs that accompany the stroke help keep the boat together.",
+                ],
+            },
+            {
+                heading: "Race day",
+                paragraphs: [
+                    "On race day, crowds fill the banks and the stands, and boats move to the starting line in heats. The sound of drums and songs carries across the water, and the final is held near the finishing point. Roads around the lake close or slow down, so it pays to arrive early and keep your plans flexible.",
+                ],
+            },
+            {
+                heading: "A place to watch from",
+                paragraphs: [
+                    "Olivia Alleppey stands at Finishing Point, Punnamada, the stretch of shore where the race ends. Staying here means you are already by the water instead of crossing a crowded town. Rooms near the race fill early, so book as soon as the date is announced.",
+                ],
+            },
+            {
+                heading: "Dates and tickets",
+                paragraphs: [
+                    "The date is set each year by the organisers and can move with the monsoon and the state calendar. It is usually held in August. Check with the Nehru Trophy Boat Race Society or Kerala Tourism before you book travel, and find out about tickets for the stands if you want a good view.",
+                ],
+            },
+            {
+                heading: "Why the race matters to Alleppey",
+                paragraphs: [
+                    "For the town, the race is more than a sporting event. It brings visitors, supports local businesses and gives villages a stage for their traditions. Hotels, restaurants, boatmen and shopkeepers all see their busiest days around it. For the crews, it is a matter of pride, and the memory of a close finish lasts for years.",
+                    "The race also keeps alive a craft, the building and care of the snake boats, and a tradition of song that might otherwise fade.",
+                ],
+            },
+            {
+                heading: "Tips for watching",
+                paragraphs: [
+                    "Arrive early, wear a hat, carry water and expect crowds. Stands give the best view, but the banks near the finishing point are also lively. Keep your phone or camera protected from sun and spray, and plan your return in advance, since roads fill up at the end of the day.",
+                ],
+            },
+            {
+                heading: "How the race has changed",
+                paragraphs: [
+                    "The format has grown over the years, with more boats, organised heats and a stronger link to the state's tourism calendar. A professional boat race league in recent years has added further races across Kerala in the season. The heart of the event, however, remains the same: villages racing their boats to the sound of song.",
+                ],
+            },
+            {
+                heading: "What else to do in race week",
+                paragraphs: [
+                    "Race week is a good time to see the town at its liveliest. Watch crews practise on the lake in the days before, visit the old town and its canals, and try local food at the stalls near the shore. Book a spa treatment for the day after the race, when the crowds have gone and the lake is calm again.",
                 ],
             },
         ],
         faqs: [
             {
                 question: "When did the Nehru Trophy Boat Race begin?",
-                answer: "After Nehru's visit to Alappuzha in 1952, when a race was organised in his honour.",
+                answer:
+                    "After Nehru's visit to Alappuzha in 1952, when a race was organised in his honour.",
             },
             {
                 question: "Where is it held?",
-                answer: "On Punnamada Lake in Alappuzha, usually in August.",
+                answer:
+                    "On Punnamada Lake in Alappuzha, usually in August.",
+            },
+            {
+                question: "Do I need a ticket?",
+                answer:
+                    "Stands may need tickets. Check with the organisers for the year you plan to go.",
+            },
+            {
+                question: "How early should I book a room?",
+                answer:
+                    "As soon as the date is announced, since rooms near the lake fill first.",
+            },
+            {
+                question: "What is a chundan vallam?",
+                answer:
+                    "A long snake boat with a raised stern, rowed by a large crew.",
+            },
+            {
+                question: "Is the race held every year?",
+                answer:
+                    "Usually, in August, though dates can change. Confirm with the organisers.",
+            },
+            {
+                question: "Can I see the trophy?",
+                answer:
+                    "The trophy is presented to the winners each year. Ask the organisers about displays or events around the race.",
             },
         ],
         updated: "2027-04-14",

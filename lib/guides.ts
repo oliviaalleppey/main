@@ -125,34 +125,66 @@ const CORE_GUIDES: Guide[] = [
         description:
             "The best things to do in Alleppey: backwater cruises, Alappuzha and Marari beaches, Kuttanad, Pathiramanal and more, from a hotel on Punnamada Lake.",
         intro:
-            "Alleppey, officially Alappuzha, is built on water: canals, lagoons and the wide Vembanad Lake. Most visitors come for the backwaters, but there is enough here to fill three or four days.",
+            "Alleppey, officially Alappuzha, is a town built around water: canals, lagoons and the broad Vembanad Lake. Most visitors arrive for a backwater cruise, and it is worth doing, but the town and the countryside around it have enough to fill three or four days. This guide lists the best things to do, grouped by the kind of day you want, with practical notes on timing and getting around.",
         sections: [
             {
                 heading: "Cruise the backwaters",
                 paragraphs: [
-                    "A backwater cruise is the reason most people come. Options range from a few hours in a small canoe through village canals to a full day or overnight on a houseboat on Vembanad Lake.",
-                    "Smaller boats reach narrow canals that houseboats cannot, so they are better for seeing village life up close.",
+                    "A backwater cruise is the reason most people come, and there are three main ways to do it. A houseboat, or kettuvallam, covers the open lake and the larger canals and can be hired for a few hours, a day or overnight. A motorboat is faster and cheaper but less atmospheric. A small canoe, often poled by a local boatman, reaches the narrow village canals that a houseboat cannot enter, and is the best way to see daily life up close.",
+                    "Many visitors do a houseboat in the morning and a canoe in the late afternoon. Agree the route, the length and what is included before you set off.",
                 ],
             },
             {
                 heading: "Beaches and the old town",
                 paragraphs: [
-                    "Alappuzha Beach has a pier and a lighthouse and is best near sunset. Marari Beach, a short drive north, is quieter and suits a long walk.",
-                    "The town centre has canals, markets and old warehouses, and is worth a few hours on foot.",
+                    "Alappuzha Beach has a long stretch of sand, an old pier and a lighthouse, and is at its best around sunset. The sea can be rough, so swim only where it is advised. Marari Beach, a short drive north, is quieter and suits a long walk or a slow afternoon.",
+                    "The town centre has canals, markets and old warehouses left from the days when Alappuzha was a busy trading port. An hour or two on foot gives a feel for everyday life that a cruise does not.",
                 ],
             },
             {
-                heading: "Kuttanad and Pathiramanal",
+                heading: "Kuttanad and the countryside",
                 paragraphs: [
-                    "Kuttanad, the rice-growing region around Alappuzha, farms below sea level, one of the few places in India where this is done. The paddy fields and bunds make good cycling and photography.",
-                    "Pathiramanal is a small island on Vembanad Lake reached by boat, known for its birdlife. Boat services depend on season and weather, so confirm before you go.",
+                    "Kuttanad, the rice-growing region around Alleppey, is farmed below sea level behind earth bunds, which is unusual in India. A bicycle ride or a boat trip through the canals shows the paddy fields, small houses and coconut palms side by side. The fields are greenest after planting and golden near harvest.",
+                    "Early morning is the best time, when it is cool and birds are active along the canal banks.",
+                ],
+            },
+            {
+                heading: "Temples, churches and heritage",
+                paragraphs: [
+                    "The Sree Krishna temple at Ambalappuzha, a short drive south of town, is known across Kerala for its palpayasam, a sweet rice and milk offering. Mannarasala, near Haripad, is a forest temple dedicated to the serpent deity. To the north, St. Andrew's Basilica at Arthunkal is a well-known pilgrimage church by the sea. Krishnapuram Palace, near Kayamkulam, is a restored royal home known for a large mural.",
+                    "Dress modestly, remove your shoes where required and check opening hours. Some temple areas are open only to Hindus, so follow signs and ask staff if you are unsure.",
+                ],
+            },
+            {
+                heading: "Islands, birds and boat races",
+                paragraphs: [
+                    "Pathiramanal is a small island on Vembanad Lake, reached by boat and known for its birdlife. Kumarakom, about an hour away, has a bird sanctuary that is best in the cooler months. If you visit in August, the Nehru Trophy Boat Race on Punnamada Lake is the biggest event of the year, and the Champakulam Moolam boat race, usually in June or July, is older and more traditional. Dates are set each year, so confirm them before you plan.",
                 ],
             },
             {
                 heading: "Eat and unwind",
                 paragraphs: [
-                    "Try Kerala fish curry, karimeen (pearl spot) and appam with stew. Karimeen pollichathu, fish baked in banana leaf, is the local favourite.",
-                    "After a day out, a spa treatment is a good way to reset. Olivia Alleppey has a spa, a pool overlooking the backwaters and several restaurants.",
+                    "Try Kerala fish curry, karimeen (pearl spot) and appam with stew. Karimeen pollichathu, fish marinated in spices and cooked in banana leaf, is the local favourite. Kuttanad duck roast is a regional speciality, and puttu with kadala curry is a classic breakfast.",
+                    "After a day out, a spa or Ayurvedic treatment is a good way to reset. Olivia Alleppey has a spa, an indoor atrium pool, a fitness centre and several restaurants at Finishing Point, Punnamada.",
+                ],
+            },
+            {
+                heading: "How to plan your days",
+                paragraphs: [
+                    "Two nights covers a cruise and the main sights. Three or four nights lets you add Kuttanad, a temple or two and the beaches at a gentler pace. Keep the middle of the day free for rest, since it is hot and humid, and book cruises in advance from December to February.",
+                ],
+            },
+            {
+                heading: "Sunset, sunrise and the lakeshore",
+                paragraphs: [
+                    "Punnamada Lake, by the Finishing Point, has open views over the water, and the shore is a pleasant place to walk at either end of the day. At dawn, a mist often sits on the lake, fishermen cast their nets and the first houseboats move out. At sunset, the sky turns gold and boats head home. Both are free and need only a little planning.",
+                    "If you want a quieter sunset, Marari Beach to the north is calmer than the town beach, and a small boat on Vembanad Lake in the late afternoon is the most memorable way to see it.",
+                ],
+            },
+            {
+                heading: "Things to do in the rain",
+                paragraphs: [
+                    "Rain comes in bursts, especially from June to September. Keep the spa, a long lunch and a temple or museum visit in reserve, and take a boat ride between showers. A light rain on the backwaters can be atmospheric, but heavy rain can stop sailing, so ask the operator on the morning.",
                 ],
             },
         ],
@@ -160,7 +192,7 @@ const CORE_GUIDES: Guide[] = [
             {
                 question: "How many days do you need in Alleppey?",
                 answer:
-                    "Two nights covers a backwater cruise and the main sights. Three or four nights lets you add Kuttanad, the beaches and a slower pace.",
+                    "Two nights covers a backwater cruise and the main sights. Three or four nights lets you add Kuttanad, the beaches and temples at a slower pace.",
             },
             {
                 question: "What is the best way to see the Alleppey backwaters?",
@@ -170,7 +202,22 @@ const CORE_GUIDES: Guide[] = [
             {
                 question: "Is Alleppey worth visiting?",
                 answer:
-                    "Yes. It is one of Kerala's most popular destinations for the backwaters, and works well as a base for two to four days.",
+                    "Yes. It is one of Kerala's most popular destinations for the backwaters and works well as a base for two to four days.",
+            },
+            {
+                question: "What is the best time of day for a cruise?",
+                answer:
+                    "Early morning and late afternoon, when it is cooler and the light is soft.",
+            },
+            {
+                question: "Can I visit Alleppey on a day trip from Kochi?",
+                answer:
+                    "You can, but the drive is about two hours each way. A night in Alleppey is far more relaxing.",
+            },
+            {
+                question: "What should I do first?",
+                answer:
+                    "Book a cruise and a room, then fill in the rest. Those two sell out first.",
             },
         ],
         updated: "2026-10-24",
@@ -183,31 +230,67 @@ const CORE_GUIDES: Guide[] = [
         description:
             "When to visit Alleppey (Alappuzha): November to February for cool weather, the monsoon for lower rates, and August for the Nehru Trophy Boat Race.",
         intro:
-            "Alleppey has a tropical climate: warm all year, with a wet monsoon. The right month depends on whether you want comfortable weather, lower prices or a festival.",
+            "The best time to visit Alleppey depends on what you want from the trip. The backwaters are beautiful all year, but the weather, the crowds and the prices change a lot with the season. This guide explains each season, with notes on festivals and boat races, so you can choose the months that suit you.",
         sections: [
             {
-                heading: "November to February: the peak season",
+                heading: "The short answer",
                 paragraphs: [
-                    "These are the coolest, driest months and the most comfortable for cruises and sightseeing. They are also the busiest and most expensive, so book ahead, especially around Christmas and New Year.",
+                    "October to March is the best season: dry, comfortable and calm on the water. December to February is the peak, with the best weather and the highest prices. If you prefer fewer people, lower rates and a green landscape, the monsoon months can work, and the pre-monsoon summer is quiet but hot.",
                 ],
             },
             {
-                heading: "March to May: hot and quiet",
+                heading: "October to November: the season begins",
                 paragraphs: [
-                    "Temperatures and humidity rise. Rates are lower and the backwaters are quiet. Plan outdoor time for early morning and evening, and use the pool in the afternoon.",
+                    "The rains ease in October and the countryside is lush and green. You may still get showers, especially in the evenings, since the northeast monsoon brings some rain to Kerala in October and November. Crowds are thinner than in December, rooms are easier to book and rates are often lower. It is a good time for a relaxed trip if you can accept a little rain.",
+                ],
+            },
+            {
+                heading: "December to February: peak season",
+                paragraphs: [
+                    "Days are warm and dry, mornings are cooler and the backwaters are at their calmest. It is the best time for long cruises, cycling in Kuttanad and sunset on the lake. It is also the busiest, especially around Christmas and New Year, so book rooms and cruises well ahead. Many hotels host special evenings at the end of December, and rooms for those dates sell out first.",
+                ],
+            },
+            {
+                heading: "March to May: summer",
+                paragraphs: [
+                    "It gets hot and humid, so plan outdoor activities for early morning and late afternoon and keep the middle of the day for the pool, the spa or a long lunch. The trade-off is fewer visitors and often better value. School holidays bring families, so weekends can be busy. Late in the season you may see short thunderstorms that cool the air.",
                 ],
             },
             {
                 heading: "June to September: the monsoon",
                 paragraphs: [
-                    "Heavy rain turns the landscape green and fills the backwaters. Rates drop, and the region suits travellers happy with wet weather and slower days. Ayurvedic treatments are traditionally associated with this season.",
-                    "The Nehru Trophy Boat Race is usually held in August and draws large crowds, so book early if you plan to attend.",
+                    "The southwest monsoon brings heavy rain, usually from early June, and the landscape turns a deep green. Some cruises pause or run shorter in bad weather, so keep your plans flexible. Many Ayurvedic centres promote the monsoon as the traditional season for treatments. Rates are often lower than in peak season, and the Nehru Trophy Boat Race in August is a strong reason to visit during the rains.",
                 ],
             },
             {
-                heading: "October: the shoulder month",
+                heading: "Festivals and events",
                 paragraphs: [
-                    "The north-east monsoon brings some rain, but the crowds have not yet arrived and the countryside is lush. A good value time to visit.",
+                    "The Champakulam Moolam boat race is usually in June or July, the Nehru Trophy Boat Race in August, and Onam in August or September. Christmas and New Year fall in the peak season. Dates vary each year, so check with the organisers or Kerala Tourism. Rooms near the races fill early.",
+                ],
+            },
+            {
+                heading: "How to choose",
+                paragraphs: [
+                    "For the best weather, choose December to February and book early. For value and quiet, try October, November or March. For green landscapes and Ayurveda, consider the monsoon, but go with flexible plans and a hotel with a spa and a pool.",
+                ],
+            },
+            {
+                heading: "Weather in a nutshell",
+                paragraphs: [
+                    "Alleppey is warm all year, with temperatures usually in the high twenties to low thirties Celsius, and humidity is high. The difference between seasons is mostly rain: the dry months are comfortable for outdoor plans, the summer is hotter and the monsoon is wet. Always check the forecast a few days before you travel, since patterns vary from year to year.",
+                ],
+            },
+            {
+                heading: "Month-by-month snapshot",
+                paragraphs: [
+                    "October and November: green, occasional showers, thinner crowds. December and January: dry, cool mornings, busiest. February: still dry and pleasant, a little quieter. March: warming up, good value. April and May: hot and humid, quiet. June and July: heavy monsoon, very green, lower rates. August: the Nehru Trophy Boat Race and Onam season. September: rain eases, and the season starts to turn.",
+                    "These are general patterns, and the exact weather changes from year to year.",
+                ],
+            },
+            {
+                heading: "Booking tips for each season",
+                paragraphs: [
+                    "In peak season, book rooms and cruises as early as you can and be ready to pay more. In the shoulder months, you can book closer to the date and ask about offers. In the monsoon, keep your plans flexible, choose a hotel with a spa and a pool, and confirm cruises on the day.",
                 ],
             },
         ],
@@ -215,17 +298,32 @@ const CORE_GUIDES: Guide[] = [
             {
                 question: "What is the best month to visit Alleppey?",
                 answer:
-                    "November to February has the most comfortable weather and is the peak season. If you prefer lower prices and green scenery, the monsoon months are a good alternative.",
+                    "December and January have the best weather, but they are also the busiest and most expensive. November and February are a good balance.",
             },
             {
-                question: "Can you take a houseboat in the monsoon?",
+                question: "Is Alleppey worth visiting in the monsoon?",
                 answer:
-                    "Services run, but heavy rain or high water can change plans, so confirm with the operator on the day.",
+                    "Yes, for green scenery, lower rates and Ayurveda, if you are flexible. Heavy rain can affect cruises.",
+            },
+            {
+                question: "Is Alleppey too hot in summer?",
+                answer:
+                    "March to May is hot and humid. Plan around the heat and use the pool and spa in the afternoon.",
             },
             {
                 question: "When is the Nehru Trophy Boat Race?",
                 answer:
-                    "Usually in August. The date is announced each year, so check before you book.",
+                    "Usually in August on Punnamada Lake. The exact date is set each year.",
+            },
+            {
+                question: "When should I book for December?",
+                answer:
+                    "As early as you can. Rooms and cruises fill quickly in the second half of the month.",
+            },
+            {
+                question: "Is it better to visit in the dry season?",
+                answer:
+                    "For long cruises, beaches and cycling, yes. For green scenery, lower prices and Ayurveda, the monsoon has its own appeal.",
             },
         ],
         updated: "2026-10-24",
