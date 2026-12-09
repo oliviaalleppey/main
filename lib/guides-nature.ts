@@ -123,6 +123,30 @@ export const NATURE_GUIDES: Guide[] = [
                     "Water, a hat, sun protection and a camera on a strap. Wear light clothing that you can sit in for a couple of hours.",
                 ],
             },
+            {
+                heading: "What a typical tour includes",
+                paragraphs: [
+                    "A tour usually starts at a jetty or a village landing, where you board a small canoe with a boatman who knows the canals. You drift or are poled through narrow channels, passing houses, small shops, schools and temples, and you may stop to meet villagers or watch a craft such as coir spinning or toddy tapping. Tours last two to three hours, and some include a stop for tea or a simple meal.",
+                ],
+            },
+            {
+                heading: "How to pick a good operator",
+                paragraphs: [
+                    "Choose a small, family-run operator with good reviews. Ask how many people go in a boat, what the route is and whether life jackets are provided. A smaller group means a quieter ride. Be wary of tours that pack many boats into one canal, which spoils the experience for everyone.",
+                ],
+            },
+            {
+                heading: "Etiquette in the villages",
+                paragraphs: [
+                    "These are people's homes. Ask before photographing anyone, keep voices low, do not throw litter and do not hand out sweets or money to children. If you want to support the village, buy something small from a local shop, or tip your boatman.",
+                ],
+            },
+            {
+                heading: "Combining a canoe tour with a houseboat",
+                paragraphs: [
+                    "A houseboat covers the wide lake and large canals, and a canoe takes you into the narrow ones. Many guests do the houseboat in the morning and a canoe in the late afternoon, when the light is soft and the villages are active. It is a good rhythm, with the larger boat for comfort and the smaller for closeness.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -132,6 +156,21 @@ export const NATURE_GUIDES: Guide[] = [
             {
                 question: "Is it suitable for children?",
                 answer: "Yes, with life jackets. Ask the operator to provide them.",
+            },
+            {
+                question: "How much does a canoe tour cost?",
+                answer:
+                    "It depends on the operator, the length and the group size. Ask for the price per boat, and check what is included.",
+            },
+            {
+                question: "Is it suitable for older travellers?",
+                answer:
+                    "Yes, if they can step in and out of a small boat. Ask for help boarding.",
+            },
+            {
+                question: "What if it rains?",
+                answer:
+                    "Light rain is fine, and some canoes have a roof. Heavy rain usually stops tours.",
             },
         ],
         updated: "2026-12-25",
@@ -295,6 +334,30 @@ export const NATURE_GUIDES: Guide[] = [
                     "Wear neutral colours, carry water and binoculars if you have them, and check the sanctuary's opening times before you set off.",
                 ],
             },
+            {
+                heading: "A sample day plan",
+                paragraphs: [
+                    "Leave Alleppey around eight, drive to Kumarakom and reach the bird sanctuary soon after it opens, when birds are most active. After a walk, take a short boat ride on the lake, then have lunch at a lakeside restaurant. In the afternoon, visit a village, a spice shop or a resort for a drink, and head back to Alleppey by late afternoon, in time for sunset on the lake.",
+                ],
+            },
+            {
+                heading: "Birds to look for",
+                paragraphs: [
+                    "Egrets, herons, cormorants, darters and kingfishers are common, and in the cooler months migratory birds arrive, including waterfowl from northern regions. Binoculars help, and a local guide can point out species quickly. Respect the sanctuary's rules, and keep noise to a minimum.",
+                ],
+            },
+            {
+                heading: "Going by water",
+                paragraphs: [
+                    "Public boats run between Alappuzha and Kottayam, and you can leave the route at a jetty near Kumarakom. The journey is slow and scenic, but check schedules, which change by season. A private boat or taxi is quicker.",
+                ],
+            },
+            {
+                heading: "Practical tips",
+                paragraphs: [
+                    "Carry water, a hat and sun protection. Wear neutral colours for birdwatching. Check the sanctuary's opening hours and ticket price, and carry cash for small purchases. Weekends can be crowded, so go on a weekday if you can.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -304,6 +367,21 @@ export const NATURE_GUIDES: Guide[] = [
             {
                 question: "Is it better to stay in Kumarakom or Alleppey?",
                 answer: "Many travellers stay in one and day-trip to the other. Alleppey has more to do around town.",
+            },
+            {
+                question: "Is Kumarakom worth a day trip?",
+                answer:
+                    "Yes, especially for birds and the quiet backwaters, in the cooler months.",
+            },
+            {
+                question: "How long should I spend there?",
+                answer:
+                    "A morning for the sanctuary and a few hours for lunch and a boat ride is enough.",
+            },
+            {
+                question: "Can I stay overnight?",
+                answer:
+                    "Yes. Kumarakom has several resorts, but Alleppey offers more to do.",
             },
         ],
         updated: "2027-01-25",

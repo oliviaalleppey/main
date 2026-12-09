@@ -288,6 +288,30 @@ export const MORE_GUIDES: Guide[] = [
                     "If you can, add an evening boat ride or a spa treatment. A single evening on the lake makes a work trip feel like a break.",
                 ],
             },
+            {
+                heading: "Working from your room",
+                paragraphs: [
+                    "Check that your room has a proper desk, good lighting and reliable power sockets. Ask about the Wi-Fi speed and whether there is a business corner or a quiet space in the hotel. If you have calls, choose a time when the connection is strong, and carry a mobile hotspot as a backup.",
+                ],
+            },
+            {
+                heading: "Meetings in town",
+                paragraphs: [
+                    "Allow extra time for traffic and parking. Arrange a driver for the day if you have several meetings. Many hotels can arrange transport and a quiet place to meet clients over coffee.",
+                ],
+            },
+            {
+                heading: "Making time to recover",
+                paragraphs: [
+                    "After a long day, a swim, a short walk by the lake or a spa treatment helps. A light dinner and an early night prepare you for the next day. If your schedule allows, add an evening boat ride.",
+                ],
+            },
+            {
+                heading: "Extending into leisure",
+                paragraphs: [
+                    "Add a day at the end of your trip, for a cruise or a day at the spa. Some travellers bring family for the extra days, turning a business trip into a short break.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -297,6 +321,21 @@ export const MORE_GUIDES: Guide[] = [
             {
                 question: "Can I host a meeting?",
                 answer: "Yes, ask the events team about meeting rooms and catering.",
+            },
+            {
+                question: "Is there a business centre?",
+                answer:
+                    "Ask the hotel about printing and business services.",
+            },
+            {
+                question: "How early can I check in?",
+                answer:
+                    "Ask in advance about early check-in, especially for morning arrivals.",
+            },
+            {
+                question: "Is the Wi-Fi reliable?",
+                answer:
+                    "Ask the hotel, and carry a backup connection.",
             },
         ],
         updated: "2027-03-26",
@@ -331,6 +370,30 @@ export const MORE_GUIDES: Guide[] = [
                     "Choose Alleppey for variety, culture and a town. Choose Kumarakom for seclusion and birds. If time allows, stay in one and visit the other for a day.",
                 ],
             },
+            {
+                heading: "Scenery and feel",
+                paragraphs: [
+                    "Alleppey has a town at its heart, with canals, markets and the lake, so it feels lively. Kumarakom is a scatter of villages and resorts along the eastern shore of the lake, so it feels quiet and green. If you want to be among people, choose Alleppey. If you want to be among trees and water, choose Kumarakom.",
+                ],
+            },
+            {
+                heading: "Activities",
+                paragraphs: [
+                    "In Alleppey, you can cruise, visit beaches, temples and a palace, eat in a range of restaurants and shop. In Kumarakom, the main activities are the bird sanctuary, lake cruises and time at your resort. Alleppey keeps you busy for several days, while Kumarakom suits one or two.",
+                ],
+            },
+            {
+                heading: "Getting there",
+                paragraphs: [
+                    "Alleppey has its own railway station and is on the main road. Kumarakom is reached by road from Kottayam, which has the nearest station. Kochi airport is around two hours from either, depending on traffic.",
+                ],
+            },
+            {
+                heading: "A simple recommendation",
+                paragraphs: [
+                    "For a first visit of two to four nights, choose Alleppey and add a day trip to Kumarakom. For a quiet, secluded stay of a night or two, choose Kumarakom. If you have a week, split it: three nights in each.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -340,6 +403,21 @@ export const MORE_GUIDES: Guide[] = [
             {
                 question: "Which is better for honeymooners?",
                 answer: "Either. Kumarakom is quieter, and Alleppey offers more to do.",
+            },
+            {
+                question: "Which is cheaper?",
+                answer:
+                    "Prices depend on the property and the season. Alleppey has a wider range of budgets.",
+            },
+            {
+                question: "Which is better for birdwatching?",
+                answer:
+                    "Kumarakom has the better-known sanctuary.",
+            },
+            {
+                question: "Which is better for families?",
+                answer:
+                    "Alleppey offers more variety, and Kumarakom is quieter. Choose a property with a pool in either.",
             },
         ],
         updated: "2027-03-29",
@@ -460,6 +538,30 @@ export const MORE_GUIDES: Guide[] = [
                     "Rooms and cruises fill quickly around festivals. Book early, expect road closures near big races and confirm dates with the organisers or Kerala Tourism.",
                 ],
             },
+            {
+                heading: "Month by month",
+                paragraphs: [
+                    "January: Arthunkal feast and the end of the peak season. February to May: quiet months, with temple festivals in many villages. June to July: the Champakulam Moolam boat race. August: the Nehru Trophy Boat Race. August to September: Onam. October to November: lighter rains and village festivals. December: Christmas and New Year.",
+                ],
+            },
+            {
+                heading: "Temple and church festivals",
+                paragraphs: [
+                    "Many temples and churches hold annual festivals with processions, music and fireworks. Dates vary by temple and follow the local calendar. If you want to see one, ask your hotel what is on during your stay, and follow local guidance about dress and conduct.",
+                ],
+            },
+            {
+                heading: "Boat races beyond the Nehru Trophy",
+                paragraphs: [
+                    "Across the region, smaller races take place on rivers and lakes in the monsoon and around Onam. They are less crowded and offer a closer view of the crews. Ask locally for dates, since announcements are often made close to the event.",
+                ],
+            },
+            {
+                heading: "Planning tips",
+                paragraphs: [
+                    "Confirm dates with the organisers or Kerala Tourism, since many follow the Malayalam calendar. Book rooms early for race weekends, and expect road closures near events.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -469,6 +571,21 @@ export const MORE_GUIDES: Guide[] = [
             {
                 question: "Do dates change every year?",
                 answer: "Yes, many follow the Malayalam calendar or are set by organisers.",
+            },
+            {
+                question: "Which festival is best for visitors?",
+                answer:
+                    "The Nehru Trophy Boat Race for spectacle, and Onam for food and culture.",
+            },
+            {
+                question: "Are festivals crowded?",
+                answer:
+                    "Major ones are. Plan ahead and keep flexible.",
+            },
+            {
+                question: "Can visitors join temple festivals?",
+                answer:
+                    "Often as spectators. Follow local guidance on dress and access.",
             },
         ],
         updated: "2027-04-09",

@@ -842,6 +842,30 @@ export const PLAN_GUIDES: Guide[] = [
                     "Kochi is closer and has more flights. Choose Trivandrum if your flights are cheaper or you are also visiting Kovalam or Varkala first.",
                 ],
             },
+            {
+                heading: "The road, stage by stage",
+                paragraphs: [
+                    "From the airport the road runs north through the outskirts of Thiruvananthapuram, then follows the national highway through Kollam and on towards Alappuzha. The first stretch is urban and slow, the middle is a mix of towns and open road, and the last stretch passes through backwater country as you approach Alappuzha. Expect to stop for a break about halfway, and allow more time on weekends, festival days and in the monsoon, when rain slows traffic.",
+                ],
+            },
+            {
+                heading: "Choosing between taxi and train",
+                paragraphs: [
+                    "A taxi is door to door and the easiest option with luggage, children or a late arrival. The train is cheaper and often scenic, but means a transfer from the airport to the central station, a wait and a short taxi at the other end. If you are travelling light and your flight lands in the morning, the train can work well. For most guests, a pre-booked taxi is simpler and not much slower once you count the connections.",
+                ],
+            },
+            {
+                heading: "What to confirm before you book a taxi",
+                paragraphs: [
+                    "Ask for a fixed fare in writing, and check what is included: tolls, parking, waiting time and night charges. Share your flight number so the driver can track delays. Confirm the vehicle type if you have a lot of luggage. If your hotel arranges the pick-up, ask for the driver's name and number before you fly.",
+                ],
+            },
+            {
+                heading: "Combining the transfer with a stop",
+                paragraphs: [
+                    "If you arrive in the morning and have time, a stop at Varkala's cliff or Kollam's backwaters can break the journey, though both add time. Most guests go straight to Alleppey, check in, rest and take an evening boat ride on the lake. After a long flight, rest is usually the better plan.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -851,6 +875,21 @@ export const PLAN_GUIDES: Guide[] = [
             {
                 question: "How long is the drive from Trivandrum?",
                 answer: "Roughly three to four hours by road, depending on traffic.",
+            },
+            {
+                question: "How much does a taxi cost?",
+                answer:
+                    "It depends on the vehicle, the season and the time of day. Ask for a fixed price in advance and compare two or three quotes.",
+            },
+            {
+                question: "Is it better to fly into Kochi or Trivandrum?",
+                answer:
+                    "Kochi is closer and has more flights. Trivandrum is better if you are also visiting Kovalam or Varkala, or if your flights are cheaper.",
+            },
+            {
+                question: "Can I travel at night?",
+                answer:
+                    "It is possible, but roads are quieter and tiring after a long flight. Tell the hotel your arrival time so they can check you in late.",
             },
         ],
         updated: "2026-12-28",
@@ -885,6 +924,30 @@ export const PLAN_GUIDES: Guide[] = [
                     "Sit on the side facing the water if you can, and avoid the very crowded morning and evening trains with large bags.",
                 ],
             },
+            {
+                heading: "Booking your ticket",
+                paragraphs: [
+                    "Tickets can be booked on the Indian Railways website or app, at the station or through agents. Reservations open well in advance, and popular trains fill up, especially on Fridays and Sundays and in the peak season. If you cannot get a reserved seat, unreserved coaches run on this route, but they are crowded at peak hours. Carry a valid photo ID, and keep a screenshot of your ticket.",
+                ],
+            },
+            {
+                heading: "Choosing the right train",
+                paragraphs: [
+                    "Some trains are express services with few stops, and others are slower passenger trains that stop at many small stations. Express services are faster, and the difference can be significant. Check the timetable for the train you plan to take, and avoid very crowded morning and evening services if you have large bags.",
+                ],
+            },
+            {
+                heading: "At the station",
+                paragraphs: [
+                    "Alappuzha station is small and easy to navigate. Outside, auto-rickshaws and taxis wait for arrivals, and prepaid options are often available. If you arrive late at night, pre-book a taxi through your hotel. Keep small change handy, and agree the fare before you set off.",
+                ],
+            },
+            {
+                heading: "What you will see",
+                paragraphs: [
+                    "The line passes through paddy fields, small towns and stretches of backwater. Sit on the side that faces the water if you can, and keep your camera ready. It is a pleasant way to begin a trip, and much cheaper than a taxi.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -894,6 +957,21 @@ export const PLAN_GUIDES: Guide[] = [
             {
                 question: "Is the train better than a taxi?",
                 answer: "It is cheaper and scenic, while a taxi is door to door and easier with luggage.",
+            },
+            {
+                question: "Is there a direct train from Kochi airport?",
+                answer:
+                    "There is no direct train from the airport. Take a taxi or bus to Ernakulam and board there.",
+            },
+            {
+                question: "Is the train safe at night?",
+                answer:
+                    "Generally yes. Keep your belongings with you and travel in reserved coaches if you can.",
+            },
+            {
+                question: "How early should I reach the station?",
+                answer:
+                    "About 30 minutes before departure is enough on this short route.",
             },
         ],
         updated: "2026-12-30",
@@ -929,6 +1007,30 @@ export const PLAN_GUIDES: Guide[] = [
                     "Houseboats and small canoes can be hired by the hour, half day or full day. Compare what is included before you book.",
                 ],
             },
+            {
+                heading: "Autos and taxis in detail",
+                paragraphs: [
+                    "Auto-rickshaws are everywhere and are best for short trips. Ask for the meter, or agree on a price before you start. For longer trips, hire a taxi for a half or full day, and ask for a fixed price covering a route and a set number of hours. Hotels can arrange reliable drivers, which is often easier than hailing one on the street.",
+                ],
+            },
+            {
+                heading: "Boats as transport",
+                paragraphs: [
+                    "The state water transport service runs boats on set routes, including the scenic route to Kottayam. Fares are low, and timings vary, so check the schedule. Private water taxis and motorboats are available at some jetties for short crossings.",
+                ],
+            },
+            {
+                heading: "Cycling and walking",
+                paragraphs: [
+                    "The flat land around Alleppey suits cycling, and many hotels or shops hire out bicycles. Walking in the old town is pleasant in the cooler hours. Take care on busy roads, and avoid cycling after dark.",
+                ],
+            },
+            {
+                heading: "Planning your day",
+                paragraphs: [
+                    "Group your outings by direction: the temples and palace lie south, the beaches and church lie north, and the lakeshore and cruises are in the centre. A single driver for the day can cover several places efficiently.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -938,6 +1040,21 @@ export const PLAN_GUIDES: Guide[] = [
             {
                 question: "Can I cycle around Alleppey?",
                 answer: "Yes, especially around the paddy fields and quiet roads. Avoid the busy town roads at peak hours.",
+            },
+            {
+                question: "Is there Uber or Ola?",
+                answer:
+                    "App availability varies, so ask your hotel to arrange a reliable taxi.",
+            },
+            {
+                question: "Can I rent a scooter?",
+                answer:
+                    "Some places rent scooters, but traffic can be heavy. Only ride if you are experienced and have a licence.",
+            },
+            {
+                question: "How do I get to Kumarakom?",
+                answer:
+                    "By road in about an hour, or by public boat towards Kottayam.",
             },
         ],
         updated: "2027-01-18",
@@ -972,6 +1089,30 @@ export const PLAN_GUIDES: Guide[] = [
                     "Tea estates, viewpoints and waterfalls are the main draws. The weather is cooler, so pack a jacket.",
                 ],
             },
+            {
+                heading: "The route and where to break the journey",
+                paragraphs: [
+                    "The road from Alleppey heads east through Kottayam and then climbs into the Western Ghats through hill towns. The last stretch has sharp bends and steep slopes, which some travellers find tiring. Break the journey at a roadside restaurant for a meal, or at a waterfall or viewpoint, and allow time for slower traffic behind lorries on the hill roads.",
+                ],
+            },
+            {
+                heading: "What to see on the way up",
+                paragraphs: [
+                    "Rubber and spice plantations line the road, with cardamom, pepper and tea appearing as you climb. Waterfalls appear after the rains, and viewpoints let you stop and look at the valley. A spice-garden visit is possible near the hills, but check that it is a real farm, not a shop.",
+                ],
+            },
+            {
+                heading: "How long to stay in Munnar",
+                paragraphs: [
+                    "Two nights is the minimum. The first afternoon is for settling in and walking among the tea. The second day can be for viewpoints, a tea museum and a drive through the estates. A third night lets you add a trek or a visit to a wildlife park, such as Eravikulam, subject to season and opening rules.",
+                ],
+            },
+            {
+                heading: "Weather and what to pack",
+                paragraphs: [
+                    "Munnar is cool and often misty, and mornings and evenings can be cold. Pack a jacket, a light sweater and comfortable shoes. In the monsoon, bring a rain jacket. Check road conditions after heavy rain, since landslides can close roads.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -981,6 +1122,21 @@ export const PLAN_GUIDES: Guide[] = [
             {
                 question: "How many nights should I stay in Munnar?",
                 answer: "Two nights is a good minimum.",
+            },
+            {
+                question: "Is it better to go to Munnar before or after Alleppey?",
+                answer:
+                    "Many travellers do the hills first and finish by the water, since the backwaters are restful after the long hill drive.",
+            },
+            {
+                question: "Can I do Munnar as a day trip from Alleppey?",
+                answer:
+                    "It is not recommended. The drive is around five hours each way.",
+            },
+            {
+                question: "What is the best season for Munnar?",
+                answer:
+                    "September to March has pleasant weather. The monsoon is green and wet.",
             },
         ],
         updated: "2027-01-08",

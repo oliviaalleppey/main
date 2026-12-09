@@ -138,6 +138,30 @@ export const STAY_GUIDES: Guide[] = [
                     "Compare the hotel's own site with booking sites. Direct bookings often come with the hotel's best rates and easier changes.",
                 ],
             },
+            {
+                heading: "Reading photos and reviews",
+                paragraphs: [
+                    "Look at recent photos taken by guests, not only the hotel's own images, and read reviews from the last few months. Pay attention to comments on cleanliness, service and noise. A single bad review is not decisive, but a pattern is. Compare ratings across several sites.",
+                ],
+            },
+            {
+                heading: "Questions to ask before you book",
+                paragraphs: [
+                    "Does the room face the lake, a courtyard or a road? Is breakfast included? What is the cancellation policy? Is there a lift, a pool and a spa? What are the check-in and check-out times? Does the hotel arrange airport transfers? Clear answers are a good sign.",
+                ],
+            },
+            {
+                heading: "What 5-star means",
+                paragraphs: [
+                    "Star ratings are assigned by authorities and can be different from guest experience. Look at what is actually offered: room size, service levels, facilities and dining. Guests' scores on review sites also help, since they reflect recent stays.",
+                ],
+            },
+            {
+                heading: "Direct versus online booking",
+                paragraphs: [
+                    "Booking sites offer comparisons and sometimes discounts. Booking direct often gives the best rates, flexible terms and a direct line to the hotel for requests. Compare both before you commit, and check that the room type and the terms match.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -147,6 +171,21 @@ export const STAY_GUIDES: Guide[] = [
             {
                 question: "Should I trust ratings on booking sites?",
                 answer: "Use them as a guide and read recent reviews, not just the score.",
+            },
+            {
+                question: "How much should I expect to pay?",
+                answer:
+                    "It depends on the season and room type. Compare rates for the same dates across sources.",
+            },
+            {
+                question: "Is a lake view worth it?",
+                answer:
+                    "For most guests, yes, since the view is a major reason to stay by the water.",
+            },
+            {
+                question: "Do I need to book months ahead?",
+                answer:
+                    "For December to February and for festival dates, yes.",
             },
         ],
         updated: "2027-01-01",
@@ -414,6 +453,30 @@ export const STAY_GUIDES: Guide[] = [
                     "Confirm headcount, equipment, catering, accommodation and transfers. Share your run-of-show early so the team can plan.",
                 ],
             },
+            {
+                heading: "Designing the programme",
+                paragraphs: [
+                    "A good offsite alternates focused sessions with open time. Plan working sessions in the morning, when energy is high and the heat is low, and use the afternoon for an activity that brings the team together, such as a backwater cruise, a cooking session or a sunset boat ride. End the day with a shared dinner. Leave space for people to rest or talk.",
+                ],
+            },
+            {
+                heading: "Room formats",
+                paragraphs: [
+                    "Match the room to the format: theatre style for presentations, classroom style for training, round tables for workshops and a boardroom for leadership meetings. Ask about screens, microphones, projectors, breakout space and Wi-Fi capacity. Check that the room can be blacked out if you need to use slides.",
+                ],
+            },
+            {
+                heading: "Food and breaks",
+                paragraphs: [
+                    "Good catering keeps people alert. Plan tea and coffee breaks, a seated lunch with plenty of choice and dietary options, and light snacks in the afternoon. Ask about local dishes for an evening meal, which many teams remember long after the meeting.",
+                ],
+            },
+            {
+                heading: "Logistics",
+                paragraphs: [
+                    "Share the schedule, headcount and special requests with the events team well ahead. Plan airport transfers for arrivals, and a clear check-in process for rooms. Confirm checkout times if your programme runs on the last day.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -423,6 +486,21 @@ export const STAY_GUIDES: Guide[] = [
             {
                 question: "Can you arrange team activities?",
                 answer: "Yes. Talk to the events team about cruises and other options.",
+            },
+            {
+                question: "How far ahead should I book?",
+                answer:
+                    "Two to three months for peak season, and a month or so at other times.",
+            },
+            {
+                question: "Can the hotel arrange team activities?",
+                answer:
+                    "Ask the events team about cruises and other activities.",
+            },
+            {
+                question: "Is there a minimum group size?",
+                answer:
+                    "Ask the events team, since terms vary.",
             },
         ],
         updated: "2027-01-15",
@@ -457,6 +535,30 @@ export const STAY_GUIDES: Guide[] = [
                     "Couples, friends who want to catch up and anyone who needs a pause. Olivia Alleppey has an indoor atrium pool, a spa, a fitness centre and 24-hour in-room dining.",
                 ],
             },
+            {
+                heading: "A sample staycation day",
+                paragraphs: [
+                    "Wake late, have a leisurely breakfast and spend the morning by the pool. After lunch, book a spa or Ayurvedic treatment, then rest. In the late afternoon, take a short walk along the lakeshore or a boat ride. Dinner is early and unhurried. There is nothing to rush for, which is the point.",
+                ],
+            },
+            {
+                heading: "Choosing the right treatment",
+                paragraphs: [
+                    "For rest, choose a full-body massage with warm oil. For a deeper reset, add a head treatment such as shirodhara. If you prefer lighter options, a facial or a foot massage is a good alternative. Ask the spa to recommend a treatment based on how you feel.",
+                ],
+            },
+            {
+                heading: "Eating lightly",
+                paragraphs: [
+                    "Kerala cooking offers many light dishes: steamed puttu, vegetable thoran, fish curry with rice, fresh fruit and tender coconut water. A relaxed meal by the pool in the afternoon, followed by a light dinner, suits a rest day.",
+                ],
+            },
+            {
+                heading: "When to plan it",
+                paragraphs: [
+                    "Midweek is quieter, and October, November and March are less busy than the peak. In the monsoon, a staycation with a covered pool and a spa is a lovely way to spend a rainy weekend.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -466,6 +568,21 @@ export const STAY_GUIDES: Guide[] = [
             {
                 question: "Is in-room dining available?",
                 answer: "Yes, 24 hours a day at Olivia Alleppey.",
+            },
+            {
+                question: "How many nights?",
+                answer:
+                    "One or two nights is enough for a restful break.",
+            },
+            {
+                question: "Do I need to book the spa in advance?",
+                answer:
+                    "It is best to, especially at weekends.",
+            },
+            {
+                question: "Is it good for couples?",
+                answer:
+                    "Yes, particularly with a couples' treatment and a quiet dinner.",
             },
         ],
         updated: "2027-01-20",
@@ -500,6 +617,30 @@ export const STAY_GUIDES: Guide[] = [
                     "Ask the restaurant about a quiet table and any special menu or cake. Book ahead for peak evenings.",
                 ],
             },
+            {
+                heading: "Planning the day",
+                paragraphs: [
+                    "Start with a late breakfast on the balcony, then a quiet morning. Book a couples' treatment in the afternoon, and plan a sunset boat ride, followed by dinner. Keep the day simple, so each part feels special. Tell the team early so they can arrange anything you would like.",
+                ],
+            },
+            {
+                heading: "Small touches that matter",
+                paragraphs: [
+                    "A handwritten note, flowers in the room, a cake at dinner and a table with a view all make a difference. Ask the hotel what it can arrange, and whether there is a cost. If you are bringing your own gift, let the team know so they can place it in the room.",
+                ],
+            },
+            {
+                heading: "Choosing the right dinner",
+                paragraphs: [
+                    "A quiet table by the water is ideal. Ask for an early or late seating if you want fewer people. Mention any dietary needs. If you prefer privacy, in-room dining is available around the clock at Olivia Alleppey.",
+                ],
+            },
+            {
+                heading: "Capturing the day",
+                paragraphs: [
+                    "Sunset on the lake is a natural spot for photographs. Ask the hotel for a recommended photographer if you would like a few pictures, or take your own on a morning walk along the shore.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -509,6 +650,21 @@ export const STAY_GUIDES: Guide[] = [
             {
                 question: "How many nights should we stay?",
                 answer: "Two nights gives time for a cruise, the spa and a slow dinner.",
+            },
+            {
+                question: "Can I arrange flowers?",
+                answer:
+                    "Ask the hotel in advance.",
+            },
+            {
+                question: "Is a private dinner possible?",
+                answer:
+                    "Ask the restaurant team what they can arrange.",
+            },
+            {
+                question: "What month is best?",
+                answer:
+                    "October to March has the best weather.",
             },
         ],
         updated: "2027-02-03",

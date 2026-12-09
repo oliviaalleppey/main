@@ -30,6 +30,30 @@ export const CULTURE_GUIDES: Guide[] = [
                     "The sea can be rough, especially in the monsoon. Follow local warnings and avoid swimming where it is not advised.",
                 ],
             },
+            {
+                heading: "The pier and the seafront",
+                paragraphs: [
+                    "The beach is a broad, open stretch of sand beside the sea, with a pier that extends out over the water. The old pier is a landmark, and people gather to watch the sun go down. The seafront has small stalls selling snacks and drinks, and a promenade for walking. Early morning is quiet and a good time for a walk.",
+                ],
+            },
+            {
+                heading: "Swimming and safety",
+                paragraphs: [
+                    "The sea can have strong currents, and swimming is not advised in many places, especially in the monsoon. Follow warnings, stay where lifeguards are present and do not swim after dark. Keep a close eye on children near the water.",
+                ],
+            },
+            {
+                heading: "Nearby places",
+                paragraphs: [
+                    "The old town, with its canals and markets, is a short ride from the beach. The Revi Karunakaran Museum, which displays antiques and artefacts, is also in town, and the Vijaya Beach Park is nearby. Check opening hours before you go.",
+                ],
+            },
+            {
+                heading: "Combining with a sunset",
+                paragraphs: [
+                    "Plan to arrive an hour before sunset to find a spot and see the colours change. Afterwards, return to your hotel for dinner. If you prefer fewer people, go on a weekday or choose Marari Beach, to the north.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -39,6 +63,21 @@ export const CULTURE_GUIDES: Guide[] = [
             {
                 question: "How far is the beach from Punnamada?",
                 answer: "A short taxi or auto ride across town. Allow some extra time at sunset.",
+            },
+            {
+                question: "What time does the lighthouse open?",
+                answer:
+                    "Hours vary, usually in the afternoon. Check before you go.",
+            },
+            {
+                question: "Is the beach clean?",
+                answer:
+                    "It is generally maintained, but crowds at sunset can leave litter. Carry your own rubbish out.",
+            },
+            {
+                question: "Is there parking?",
+                answer:
+                    "There is some parking near the seafront, but it fills quickly on weekends.",
             },
         ],
         updated: "2026-12-21",
@@ -73,6 +112,30 @@ export const CULTURE_GUIDES: Guide[] = [
                     "Go in the morning or late afternoon. Bring water, sun protection and cash, as facilities are limited.",
                 ],
             },
+            {
+                heading: "What the beach is like",
+                paragraphs: [
+                    "Marari is a long strip of golden sand fringed with coconut palms, with fishing boats pulled up on the shore. It is quiet, and the sea is often calm in the dry season, though currents can still be strong. Beach life is simple: walking, sitting and watching the boats and fishermen at work.",
+                ],
+            },
+            {
+                heading: "Local life and fishing",
+                paragraphs: [
+                    "Fishing communities live along the coast, and in the morning you can see boats landing their catch, with nets spread on the sand. Visitors are welcome to watch, but ask before taking photographs and avoid getting in the way. Fresh fish is sold near the beach.",
+                ],
+            },
+            {
+                heading: "Where to eat",
+                paragraphs: [
+                    "A few small restaurants and cafés serve seafood and Kerala dishes, and some resorts open their restaurants to day visitors. Fish curry, fried fish and a simple meal of rice and vegetables are common. Carry water and snacks in case options are limited.",
+                ],
+            },
+            {
+                heading: "Making a day of it",
+                paragraphs: [
+                    "Combine Marari with a stop at Arthunkal, where the St. Andrew's Basilica stands by the sea, or with a visit to a coir village. Leave Alleppey in the morning, spend the middle of the day on the beach and return before sunset.",
+                ],
+            },
         ],
         faqs: [
             {
@@ -82,6 +145,21 @@ export const CULTURE_GUIDES: Guide[] = [
             {
                 question: "Is it crowded?",
                 answer: "Usually quiet, even in season.",
+            },
+            {
+                question: "Is Marari good for swimming?",
+                answer:
+                    "Conditions vary. Follow local advice and avoid rough seas.",
+            },
+            {
+                question: "Is it better than Alappuzha Beach?",
+                answer:
+                    "It is quieter and cleaner, but has fewer facilities.",
+            },
+            {
+                question: "Is it safe to visit alone?",
+                answer:
+                    "Generally yes, in daylight. Avoid empty stretches after dark.",
             },
         ],
         updated: "2027-01-11",
