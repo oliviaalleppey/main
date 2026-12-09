@@ -1,7 +1,9 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { pageMetadata, absoluteUrl, BRAND } from '@/lib/seo';
 import { getGuide, liveGuides } from '@/lib/guides';
+import { getGuidePhotos, photoTopic } from '@/lib/guide-photos';
 import JsonLd from '@/components/seo/json-ld';
 import { breadcrumbSchema, faqSchema, HOTEL_ID } from '@/lib/structured-data';
 
@@ -17,7 +19,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     const { slug } = await params;
     const guide = getGuide(slug);
     if (!guide) return { title: 'Guide Not Found', robots: { index: false, follow: false } };
-    return pageMetadata({ title: guide.title, description: guide.description, path: `/guides/${slug}` });
+    const { topic, featured } = photoTopic(guide);
+    const [hero] = featured ? await getGuidePhotos(slug, topic, 1) : [];
+    return pageMetadata({
+        title: guide.title,
+        description: guide.description,
+        path: `/guides/${slug}`,
+        image: hero?.url,
+    });
 }
 
 export default async function GuidePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -26,6 +35,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     if (!guide) notFound();
 
     const url = absoluteUrl(`/guides/${guide.slug}`);
+    const { topic, featured } = photoTopic(guide);
+    // A photo at the top only when the hotel is the subject; the strip near the
+    // button always shows the property.
+    const topPhotos = featured ? await getGuidePhotos(guide.slug, topic, 1) : [];
+    const stripPhotos = await getGuidePhotos(`${guide.slug}-strip`, 'property', 3);
     const others = liveGuides().filter((other) => other.slug !== guide.slug);
     // Same-category guides first, then the rest, so each post links to its neighbours.
     const related = [
@@ -47,6 +61,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                         datePublished: guide.updated,
                         author: { '@type': 'Organization', name: BRAND },
                         publisher: { '@id': HOTEL_ID },
+                        ...(topPhotos[0] ? { image: [topPhotos[0].url] } : {}),
                     },
                     faqSchema(guide.faqs),
                     breadcrumbSchema([
@@ -64,7 +79,25 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                     <h1 className="text-4xl md:text-6xl font-serif text-[var(--text-dark)] tracking-wide leading-tight mb-8">
                         {guide.h1}
                     </h1>
-                    <p className="text-xl text-[#403A35] leading-relaxed mb-12">{guide.intro}</p>
+                    <p className="text-xl text-[#403A35] leading-relaxed mb-10">{guide.intro}</p>
+
+                    {topPhotos[0] && (
+                        <figure className="mb-12">
+                            <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#EFE8DD]">
+                                <Image
+                                    src={topPhotos[0].url}
+                                    alt={topPhotos[0].alt}
+                                    fill
+                                    priority
+                                    sizes="(min-width: 768px) 768px, 100vw"
+                                    className="object-cover"
+                                />
+                            </div>
+                            <figcaption className="mt-2 text-xs tracking-[0.15em] uppercase text-[#6B645C]">
+                                {topPhotos[0].caption}
+                            </figcaption>
+                        </figure>
+                    )}
 
                     {guide.sections.map((section) => (
                         <section key={section.heading} className="mb-10">
@@ -88,6 +121,22 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                             ))}
                         </dl>
                     </section>
+
+                    {stripPhotos.length > 0 && (
+                        <div className="grid grid-cols-3 gap-2 md:gap-3 mb-6">
+                            {stripPhotos.map((photo) => (
+                                <div key={photo.url} className="relative aspect-[4/3] overflow-hidden bg-[#EFE8DD]">
+                                    <Image
+                                        src={photo.url}
+                                        alt={photo.alt}
+                                        fill
+                                        sizes="(min-width: 768px) 250px, 33vw"
+                                        className="object-cover"
+                                    />
+                                </div>
+                            ))}
+                        </div>
+                    )}
 
                     <div className="bg-white border border-[#DED6CB] p-8 text-center mb-14">
                         <p className="font-serif text-2xl text-[var(--text-dark)] mb-4">Stay at Finishing Point, Punnamada</p>
