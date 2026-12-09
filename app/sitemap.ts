@@ -6,8 +6,8 @@ import { absoluteUrl } from "@/lib/seo";
 import { findParentVenue } from "@/lib/venue-sections";
 import { liveGuides } from "@/lib/guides";
 
-// Regenerate at most once a day; room and outlet slugs change rarely.
-export const revalidate = 86400;
+// Regenerate hourly so scheduled guides appear soon after their publish time.
+export const revalidate = 3600;
 
 type Entry = MetadataRoute.Sitemap[number];
 

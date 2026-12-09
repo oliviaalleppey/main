@@ -8,6 +8,20 @@
  * copy tells readers to confirm them instead of stating a fixed figure.
  */
 
+import { PLAN_GUIDES } from "./guides-plan";
+import { NATURE_GUIDES } from "./guides-nature";
+import { CULTURE_GUIDES } from "./guides-culture";
+import { STAY_GUIDES } from "./guides-stay";
+
+export type GuideCategory = "Plan your trip" | "Backwaters & nature" | "Culture & food" | "Stay at Olivia";
+
+export const GUIDE_CATEGORIES: GuideCategory[] = [
+    "Plan your trip",
+    "Backwaters & nature",
+    "Culture & food",
+    "Stay at Olivia",
+];
+
 export type GuideSection = { heading: string; paragraphs: string[] };
 
 export type Guide = {
@@ -30,9 +44,25 @@ export type Guide = {
      * 404s and drops out of the guides index and the sitemap. For event pages.
      */
     expires?: string;
+    /**
+     * Optional ISO timestamp (with offset) before which the guide is hidden. Lets a
+     * batch of posts be written up front and go live a few at a time.
+     */
+    publishAt?: string;
+    /** Group on the guides index and "more guides" links. Defaults to "Plan your trip". */
+    category?: GuideCategory;
 };
 
-export const GUIDES: Guide[] = [
+/** Categories for the original guides, which predate the `category` field. */
+const LEGACY_CATEGORY: Record<string, GuideCategory> = {
+    "nehru-trophy-boat-race-stay": "Culture & food",
+    "alleppey-houseboat-vs-resort": "Stay at Olivia",
+    "new-years-eve-in-alleppey": "Stay at Olivia",
+    "alleppey-honeymoon-guide": "Stay at Olivia",
+    "alleppey-family-stay": "Stay at Olivia",
+};
+
+const CORE_GUIDES: Guide[] = [
     {
         slug: "nehru-trophy-boat-race-stay",
         title: "Nehru Trophy Boat Race: Where to Stay",
@@ -460,9 +490,20 @@ export const GUIDES: Guide[] = [
     },
 ];
 
-/** False once a guide's `expires` time has passed. */
+export const GUIDES: Guide[] = [
+    ...CORE_GUIDES.map((guide) => ({ ...guide, category: guide.category ?? LEGACY_CATEGORY[guide.slug] ?? "Plan your trip" })),
+    ...PLAN_GUIDES,
+    ...NATURE_GUIDES,
+    ...CULTURE_GUIDES,
+    ...STAY_GUIDES,
+];
+
+/** False before a guide's `publishAt` and after its `expires`. */
 export function isGuideLive(guide: Guide, now: Date = new Date()): boolean {
-    return !guide.expires || now.getTime() < new Date(guide.expires).getTime();
+    const t = now.getTime();
+    if (guide.publishAt && t < new Date(guide.publishAt).getTime()) return false;
+    if (guide.expires && t >= new Date(guide.expires).getTime()) return false;
+    return true;
 }
 
 /** Guides that should still be shown, linked and listed in the sitemap. */

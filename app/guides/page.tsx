@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { pageMetadata } from '@/lib/seo';
-import { liveGuides } from '@/lib/guides';
+import { GUIDE_CATEGORIES, liveGuides } from '@/lib/guides';
 import JsonLd from '@/components/seo/json-ld';
 import { breadcrumbSchema } from '@/lib/structured-data';
 
@@ -12,6 +12,7 @@ export const metadata = pageMetadata({
 });
 
 export default function GuidesPage() {
+    const guides = liveGuides();
     return (
         <main className="min-h-screen bg-[var(--surface-cream)] font-sans">
             <JsonLd data={breadcrumbSchema([{ name: 'Guides', path: '/guides' }])} />
@@ -23,17 +24,28 @@ export default function GuidesPage() {
                 </p>
             </section>
             <section className="px-6 md:px-12 pb-24">
-                <div className="max-w-4xl mx-auto grid gap-6 md:grid-cols-2">
-                    {liveGuides().map((guide) => (
-                        <Link
-                            key={guide.slug}
-                            href={`/guides/${guide.slug}`}
-                            className="block bg-white border border-[#DED6CB] hover:border-[var(--gold-accent)] transition-colors p-8"
-                        >
-                            <h2 className="text-2xl font-serif text-[var(--text-dark)] mb-3">{guide.h1}</h2>
-                            <p className="text-[#59544D] leading-relaxed">{guide.description}</p>
-                        </Link>
-                    ))}
+                <div className="max-w-4xl mx-auto space-y-14">
+                    {GUIDE_CATEGORIES.map((category) => {
+                        const items = guides.filter((guide) => guide.category === category);
+                        if (items.length === 0) return null;
+                        return (
+                            <div key={category}>
+                                <h2 className="text-3xl font-serif text-[var(--text-dark)] mb-6">{category}</h2>
+                                <div className="grid gap-6 md:grid-cols-2">
+                                    {items.map((guide) => (
+                                        <Link
+                                            key={guide.slug}
+                                            href={`/guides/${guide.slug}`}
+                                            className="block bg-white border border-[#DED6CB] hover:border-[var(--gold-accent)] transition-colors p-8"
+                                        >
+                                            <h3 className="text-2xl font-serif text-[var(--text-dark)] mb-3">{guide.h1}</h3>
+                                            <p className="text-[#59544D] leading-relaxed">{guide.description}</p>
+                                        </Link>
+                                    ))}
+                                </div>
+                            </div>
+                        );
+                    })}
                 </div>
             </section>
         </main>

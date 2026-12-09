@@ -1,14 +1,16 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { pageMetadata, absoluteUrl, BRAND } from '@/lib/seo';
-import { GUIDES, getGuide, liveGuides } from '@/lib/guides';
+import { getGuide, liveGuides } from '@/lib/guides';
 import JsonLd from '@/components/seo/json-ld';
 import { breadcrumbSchema, faqSchema, HOTEL_ID } from '@/lib/structured-data';
 
-export const dynamicParams = false;
+// Guides can have a publish date, so a slug that is not live yet is rendered on
+// demand (and 404s until then) instead of being fixed at build time.
+export const dynamicParams = true;
 
 export function generateStaticParams() {
-    return GUIDES.map((guide) => ({ slug: guide.slug }));
+    return liveGuides().map((guide) => ({ slug: guide.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
@@ -24,7 +26,12 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     if (!guide) notFound();
 
     const url = absoluteUrl(`/guides/${guide.slug}`);
-    const related = liveGuides().filter((other) => other.slug !== guide.slug);
+    const others = liveGuides().filter((other) => other.slug !== guide.slug);
+    // Same-category guides first, then the rest, so each post links to its neighbours.
+    const related = [
+        ...others.filter((other) => other.category === guide.category),
+        ...others.filter((other) => other.category !== guide.category),
+    ].slice(0, 6);
 
     return (
         <main className="min-h-screen bg-[var(--surface-cream)] font-sans">
