@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata: Metadata = pageMetadata({
     title: 'Spa & Wellness in Alappuzha',
     description:
-        'Spa and wellness at Olivia Alleppey, Alappuzha. Ayurvedic therapies, spa treatments, a fitness centre and an indoor atrium pool.',
+        'Spa and wellness at Olivia Alleppey, Alappuzha. Ayurvedic therapies, signature spa treatments, a fitness centre and an indoor atrium pool overlooking the Kerala backwaters.',
     path: '/wellness',
 });
 

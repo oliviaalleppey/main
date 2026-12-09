@@ -11,7 +11,7 @@ import { breadcrumbSchema } from "@/lib/structured-data";
 export const revalidate = 0;
 
 export const metadata: Metadata = pageMetadata({
-    title: "Rooms & Suites",
+    title: "Luxury Rooms & Suites in Alappuzha",
     description:
         "Luxury rooms and suites at Olivia Alleppey, Alappuzha. Lake-view and canal-view rooms, balcony suites and the Boat Race Suite, with direct-booking rates.",
     path: "/rooms",

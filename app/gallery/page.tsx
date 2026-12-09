@@ -5,7 +5,7 @@ import { eq, asc, desc } from 'drizzle-orm';
 import GalleryClient from './GalleryClient';
 
 export const metadata = pageMetadata({
-    title: 'Photo Gallery',
+    title: 'Photo Gallery, 5-Star Hotel in Alappuzha',
     description:
         'Explore Olivia Alleppey in pictures — rooms and suites, dining venues, the spa, pool and banquet spaces at our 5-star hotel in Alappuzha, Kerala.',
     path: '/gallery',

@@ -64,7 +64,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${BRAND} - Luxury 5-Star Hotel in Alappuzha`,
-    description: "Experience unparalleled luxury at Olivia Alleppey, Kerala.",
+    description:
+      "Book direct at Olivia Alleppey, a luxury 5-star hotel at Finishing Point, Alappuzha, Kerala. Lake-view rooms, spa, fine dining and backwater views.",
   },
   robots: {
     index: true,
