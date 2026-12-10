@@ -15,6 +15,7 @@ const NAV_ITEMS: Array<{ label: string; href: string; activePrefixes?: string[] 
     { label: 'Dining', href: '/dining' },
     { label: 'Wellness', href: '/wellness' },
     { label: 'Gallery', href: '/gallery' },
+    { label: 'Guides', href: '/guides' },
     { label: 'Membership', href: '/membership' },
 ];
 
@@ -220,14 +221,14 @@ export default function RosewoodHeader() {
                             <Link
                                 key={item.label}
                                 href={item.href}
-                                className={`relative flex items-center h-full font-sans text-[15px] tracking-[0.03em] whitespace-nowrap transition-colors px-4 ${isActive
+                                className={`relative flex items-center h-full font-sans text-[15px] tracking-[0.03em] whitespace-nowrap transition-colors px-3 2xl:px-4 ${isActive
                                         ? 'text-[var(--brand-primary)] font-semibold'
                                         : 'text-[#3A342D] font-medium hover:text-[#111]'
                                     }`}
                             >
                                 {item.label}
                                 {isActive && (
-                                    <span className="absolute bottom-3 left-4 right-4 h-[2px] bg-[var(--gold-accent)]" />
+                                    <span className="absolute bottom-3 left-3 right-3 2xl:left-4 2xl:right-4 h-[2px] bg-[var(--gold-accent)]" />
                                 )}
                             </Link>
                         );
