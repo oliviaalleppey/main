@@ -1,3 +1,4 @@
+import PlanYourVisit from '@/components/seo/plan-your-visit';
 // 'use client'; removed to allow generateMetadata and async component
 
 import React from 'react';
@@ -161,6 +162,8 @@ export default async function RoomDetailPage({ params }: { params: Promise<{ slu
                 basePrice={room.basePrice}
                 roomSlug={slug}
             />
+
+            <PlanYourVisit topic="rooms" />
         </main>
     );
 }

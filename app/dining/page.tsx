@@ -1,3 +1,4 @@
+import PlanYourVisit from '@/components/seo/plan-your-visit';
 import { pageMetadata } from '@/lib/seo';
 import type { Metadata } from 'next';
 import { getDiningImages } from '@/app/admin/media/actions';
@@ -92,5 +93,10 @@ export default async function DiningPage() {
         image: dbImages[o.slug] || o.image,
     }));
 
-    return <DiningClient outlets={allOutlets} />;
+    return (
+        <>
+            <DiningClient outlets={allOutlets} />
+            <PlanYourVisit topic="dining" />
+        </>
+    );
 }

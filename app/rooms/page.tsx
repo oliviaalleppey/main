@@ -1,3 +1,4 @@
+import PlanYourVisit from '@/components/seo/plan-your-visit';
 import type { Metadata } from "next";
 import RoomsClient from "@/components/rooms/rooms-client";
 import { getRoomTypes } from "@/lib/services/room-management";
@@ -48,6 +49,7 @@ export default async function RoomsPage() {
         <main className="min-h-screen bg-[var(--surface-cream)] font-sans selection:bg-[var(--gold-accent)] selection:text-white">
             <JsonLd data={breadcrumbSchema([{ name: "Rooms & Suites", path: "/rooms" }])} />
             <RoomsClient rooms={serializedRooms} />
+            <PlanYourVisit topic="rooms" />
         </main>
     );
 }

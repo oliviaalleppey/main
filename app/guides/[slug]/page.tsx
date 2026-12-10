@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { pageMetadata, absoluteUrl, BRAND } from '@/lib/seo';
 import { getGuide, liveGuides } from '@/lib/guides';
 import { getGuidePhotos, photoTopic } from '@/lib/guide-photos';
+import { servicePagesFor } from '@/lib/guide-links';
 import JsonLd from '@/components/seo/json-ld';
 import { breadcrumbSchema, faqSchema, HOTEL_ID } from '@/lib/structured-data';
 
@@ -147,6 +148,18 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                             {guide.cta.label}
                         </Link>
                     </div>
+
+                    <h2 className="text-xl font-serif text-[var(--text-dark)] mb-4">At Olivia Alleppey</h2>
+                    <ul className="grid gap-4 sm:grid-cols-3 mb-14">
+                        {servicePagesFor(guide).map((service) => (
+                            <li key={service.href}>
+                                <Link href={service.href} className="block bg-white border border-[#DED6CB] hover:border-[var(--gold-accent)] transition-colors p-5 h-full">
+                                    <span className="block font-serif text-lg text-[var(--text-dark)] mb-1">{service.label}</span>
+                                    <span className="block text-sm text-[#59544D] leading-relaxed">{service.blurb}</span>
+                                </Link>
+                            </li>
+                        ))}
+                    </ul>
 
                     <h2 className="text-xl font-serif text-[var(--text-dark)] mb-4">More guides</h2>
                     <ul className="space-y-2">

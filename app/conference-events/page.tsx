@@ -1,3 +1,4 @@
+import PlanYourVisit from '@/components/seo/plan-your-visit';
 import type { Metadata } from 'next';
 import { db } from '@/lib/db';
 import { venues } from '@/lib/db/schema';
@@ -43,6 +44,7 @@ export default async function ConferenceEventsPage() {
                 ])}
             />
             <ConferenceEventsClient venueSlugs={venueSlugs} />
+            <PlanYourVisit topic="events" />
         </>
     );
 }

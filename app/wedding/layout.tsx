@@ -1,3 +1,4 @@
+import PlanYourVisit from '@/components/seo/plan-your-visit';
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
 
@@ -10,5 +11,10 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function WeddingLayout({ children }: { children: React.ReactNode }) {
-    return children;
+    return (
+        <>
+            {children}
+            <PlanYourVisit topic="wedding" />
+        </>
+    );
 }
