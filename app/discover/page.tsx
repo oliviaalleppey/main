@@ -3,7 +3,7 @@ import { getPageHeaders, getDiscoverExperienceImages } from '@/app/admin/media/a
 import { db } from '@/lib/db';
 import { roomTypes } from '@/lib/db/schema';
 import { eq } from 'drizzle-orm';
-import { GUIDES } from '@/lib/guides';
+import { liveGuides } from '@/lib/guides';
 import DiscoverClient from './DiscoverClient';
 
 export const metadata = pageMetadata({
@@ -30,7 +30,9 @@ export default async function DiscoverPage() {
     ]);
     const discoverHeader = pageHeaders.discover;
 
-    const guides = GUIDES.map((guide) => ({ slug: guide.slug, title: guide.h1 }));
+    // Only guides that are live (not scheduled or expired), capped so the list stays short;
+    // the full set is on /guides.
+    const guides = liveGuides().slice(0, 12).map((guide) => ({ slug: guide.slug, title: guide.h1 }));
 
     return <DiscoverClient headerImage={discoverHeader?.url} rooms={rooms} experienceImages={experienceImages} guides={guides} />;
 }

@@ -652,6 +652,14 @@ export default function DiscoverClient({ headerImage, rooms = [], experienceImag
                                 </li>
                             ))}
                         </ul>
+                        <p className="mt-8 text-center">
+                            <Link
+                                href="/guides"
+                                className="text-[11px] tracking-[0.25em] uppercase text-[var(--gold-accent-dark)] border-b border-[var(--gold-accent-dark)] pb-1"
+                            >
+                                See all travel guides
+                            </Link>
+                        </p>
                     </div>
                 </section>
             )}
