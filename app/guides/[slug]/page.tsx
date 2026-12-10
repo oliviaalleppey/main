@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { pageMetadata, absoluteUrl, BRAND } from '@/lib/seo';
+import { pageMetadata, absoluteUrl, BRAND, OG_IMAGE_URL } from '@/lib/seo';
 import { getGuide, liveGuides } from '@/lib/guides';
 import { getGuidePhotos, photoTopic } from '@/lib/guide-photos';
 import { servicePagesFor } from '@/lib/guide-links';
@@ -62,7 +62,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                         datePublished: guide.updated,
                         author: { '@type': 'Organization', name: BRAND },
                         publisher: { '@id': HOTEL_ID },
-                        ...(topPhotos[0] ? { image: [topPhotos[0].url] } : {}),
+                        // Header photo if there is one, else a property photo, else the site card.
+                        image: [topPhotos[0]?.url ?? stripPhotos[0]?.url ?? OG_IMAGE_URL],
                     },
                     faqSchema(guide.faqs),
                     breadcrumbSchema([
