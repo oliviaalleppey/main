@@ -9,21 +9,37 @@ const CONSENT_MAX_AGE = 60 * 60 * 24 * 180;
 
 type ConsentChoice = 'accepted' | 'essential';
 
+// Storage and cookie access can throw (SecurityError) where the browser blocks
+// storage: Safari/macOS link previews, some in-app browsers, strict privacy
+// modes. An uncaught throw in an effect takes down the whole page, so every
+// access is guarded and a failure just means "no stored choice".
 function readConsentCookie() {
     if (typeof document === 'undefined') return null;
 
-    const match = document.cookie
-        .split('; ')
-        .find((row) => row.startsWith(`${CONSENT_COOKIE_NAME}=`));
+    try {
+        const match = document.cookie
+            .split('; ')
+            .find((row) => row.startsWith(`${CONSENT_COOKIE_NAME}=`));
 
-    return match ? decodeURIComponent(match.split('=')[1]) : null;
+        return match ? decodeURIComponent(match.split('=')[1]) : null;
+    } catch {
+        return null;
+    }
+}
+
+function readStoredChoice() {
+    try {
+        return window.localStorage.getItem(CONSENT_STORAGE_KEY);
+    } catch {
+        return null;
+    }
 }
 
 export default function CookieConsentBanner() {
     const [isVisible, setIsVisible] = useState(false);
 
     useEffect(() => {
-        const storedChoice = window.localStorage.getItem(CONSENT_STORAGE_KEY);
+        const storedChoice = readStoredChoice();
         const cookieChoice = readConsentCookie();
 
         if (storedChoice || cookieChoice) return;
@@ -38,8 +54,12 @@ export default function CookieConsentBanner() {
     }, []);
 
     const saveChoice = (choice: ConsentChoice) => {
-        window.localStorage.setItem(CONSENT_STORAGE_KEY, choice);
-        document.cookie = `${CONSENT_COOKIE_NAME}=${encodeURIComponent(choice)}; path=/; max-age=${CONSENT_MAX_AGE}; SameSite=Lax`;
+        try {
+            window.localStorage.setItem(CONSENT_STORAGE_KEY, choice);
+        } catch {}
+        try {
+            document.cookie = `${CONSENT_COOKIE_NAME}=${encodeURIComponent(choice)}; path=/; max-age=${CONSENT_MAX_AGE}; SameSite=Lax`;
+        } catch {}
         window.dispatchEvent(new CustomEvent('cookie-consent-changed', { detail: choice }));
         setIsVisible(false);
     };
