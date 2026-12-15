@@ -42,7 +42,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-05",
-        publishAt: "2027-03-05T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -85,7 +84,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-08",
-        publishAt: "2027-03-08T09:00:00+05:30",
         cta: { label: "Book rooms", href: "/rooms" },
     },
     {
@@ -128,7 +126,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-12",
-        publishAt: "2027-03-12T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -171,7 +168,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-15",
-        publishAt: "2027-03-15T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -214,7 +210,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-19",
-        publishAt: "2027-03-19T09:00:00+05:30",
         cta: { label: "Explore wellness", href: "/wellness" },
     },
     {
@@ -257,7 +252,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-22",
-        publishAt: "2027-03-22T09:00:00+05:30",
         cta: { label: "See family rooms", href: "/rooms" },
     },
     {
@@ -339,7 +333,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-26",
-        publishAt: "2027-03-26T09:00:00+05:30",
         cta: { label: "Explore events", href: "/conference-events" },
     },
     {
@@ -421,7 +414,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-29",
-        publishAt: "2027-03-29T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -464,7 +456,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-02",
-        publishAt: "2027-04-02T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -507,7 +498,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-05",
-        publishAt: "2027-04-05T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -589,7 +579,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-09",
-        publishAt: "2027-04-09T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -632,7 +621,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-12",
-        publishAt: "2027-04-12T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -675,7 +663,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-16",
-        publishAt: "2027-04-16T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -718,7 +705,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-19",
-        publishAt: "2027-04-19T09:00:00+05:30",
         cta: { label: "Check rates", href: "/rooms" },
     },
     {
@@ -761,7 +747,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-23",
-        publishAt: "2027-04-23T09:00:00+05:30",
         cta: { label: "Explore weddings", href: "/wedding" },
     },
     {
@@ -804,7 +789,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-26",
-        publishAt: "2027-04-26T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/contact" },
     },
     {
@@ -847,7 +831,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-30",
-        publishAt: "2027-04-30T09:00:00+05:30",
         cta: { label: "See suites", href: "/rooms" },
     },
     {
@@ -890,7 +873,6 @@ export const MORE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-05-03",
-        publishAt: "2027-05-03T09:00:00+05:30",
         cta: { label: "Book a room", href: "/rooms" },
     },
 ];

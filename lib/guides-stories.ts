@@ -112,7 +112,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-10",
-        publishAt: "2027-03-10T09:00:00+05:30",
         cta: { label: "View lake-view rooms", href: "/rooms" },
     },
     {
@@ -226,7 +225,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-17",
-        publishAt: "2027-03-17T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/contact" },
     },
     {
@@ -270,7 +268,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-24",
-        publishAt: "2027-03-24T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -319,7 +316,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-31",
-        publishAt: "2027-03-31T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -362,7 +358,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-07",
-        publishAt: "2027-04-07T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -475,7 +470,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-14",
-        publishAt: "2027-04-14T09:00:00+05:30",
         cta: { label: "Stay at the finishing point", href: "/rooms" },
     },
     {
@@ -518,7 +512,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-21",
-        publishAt: "2027-04-21T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -561,7 +554,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-04-28",
-        publishAt: "2027-04-28T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -604,7 +596,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-05-05",
-        publishAt: "2027-05-05T09:00:00+05:30",
         cta: { label: "Book a lake-view room", href: "/rooms" },
     },
     {
@@ -647,7 +638,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-05-07",
-        publishAt: "2027-05-07T09:00:00+05:30",
         cta: { label: "See our dining", href: "/dining" },
     },
     {
@@ -690,7 +680,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-05-10",
-        publishAt: "2027-05-10T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -733,7 +722,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-05-12",
-        publishAt: "2027-05-12T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -776,7 +764,6 @@ export const STORY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-05-14",
-        publishAt: "2027-05-14T09:00:00+05:30",
         cta: { label: "View rooms", href: "/rooms" },
     },
 ];
