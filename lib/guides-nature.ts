@@ -174,7 +174,6 @@ export const NATURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2026-12-25",
-        publishAt: "2026-12-25T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -217,7 +216,6 @@ export const NATURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2026-12-23",
-        publishAt: "2026-12-23T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -260,7 +258,6 @@ export const NATURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-22",
-        publishAt: "2027-01-22T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/contact" },
     },
     {
@@ -303,7 +300,6 @@ export const NATURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-13",
-        publishAt: "2027-01-13T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -385,7 +381,6 @@ export const NATURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-25",
-        publishAt: "2027-01-25T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -428,7 +423,6 @@ export const NATURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-04",
-        publishAt: "2027-01-04T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -471,7 +465,6 @@ export const NATURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-08",
-        publishAt: "2027-02-08T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -514,7 +507,6 @@ export const NATURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-01",
-        publishAt: "2027-03-01T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
 ];

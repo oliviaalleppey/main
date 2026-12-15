@@ -189,7 +189,6 @@ export const STAY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-01",
-        publishAt: "2027-01-01T09:00:00+05:30",
         cta: { label: "View our rooms", href: "/rooms" },
     },
     {
@@ -302,7 +301,6 @@ export const STAY_GUIDES: Guide[] = [
             },
         ],
         updated: "2026-12-18",
-        publishAt: "2026-12-18T09:00:00+05:30",
         cta: { label: "Explore wellness", href: "/wellness" },
     },
     {
@@ -504,7 +502,6 @@ export const STAY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-15",
-        publishAt: "2027-01-15T09:00:00+05:30",
         cta: { label: "Explore events", href: "/conference-events" },
     },
     {
@@ -586,7 +583,6 @@ export const STAY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-20",
-        publishAt: "2027-01-20T09:00:00+05:30",
         cta: { label: "Book a room", href: "/rooms" },
     },
     {
@@ -668,7 +664,6 @@ export const STAY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-03",
-        publishAt: "2027-02-03T09:00:00+05:30",
         cta: { label: "See suites", href: "/rooms" },
     },
     {
@@ -711,7 +706,6 @@ export const STAY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-12",
-        publishAt: "2027-02-12T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/contact" },
     },
     {
@@ -754,7 +748,6 @@ export const STAY_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-26",
-        publishAt: "2027-02-26T09:00:00+05:30",
         cta: { label: "Explore wellness", href: "/wellness" },
     },
 ];

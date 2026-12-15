@@ -81,7 +81,6 @@ export const CULTURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2026-12-21",
-        publishAt: "2026-12-21T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -163,7 +162,6 @@ export const CULTURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-11",
-        publishAt: "2027-01-11T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -206,7 +204,6 @@ export const CULTURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-27",
-        publishAt: "2027-01-27T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -249,7 +246,6 @@ export const CULTURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-10",
-        publishAt: "2027-02-10T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -292,7 +288,6 @@ export const CULTURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-19",
-        publishAt: "2027-02-19T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -335,7 +330,6 @@ export const CULTURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-22",
-        publishAt: "2027-02-22T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -378,7 +372,6 @@ export const CULTURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-17",
-        publishAt: "2027-02-17T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -421,7 +414,6 @@ export const CULTURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-05",
-        publishAt: "2027-02-05T09:00:00+05:30",
         cta: { label: "See our dining", href: "/dining" },
     },
     {
@@ -536,7 +528,6 @@ export const CULTURE_GUIDES: Guide[] = [
             },
         ],
         updated: "2026-12-14",
-        publishAt: "2026-12-14T09:00:00+05:30",
         cta: { label: "See our dining", href: "/dining" },
     },
 ];

@@ -269,7 +269,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2026-12-16",
-        publishAt: "2026-12-16T09:00:00+05:30",
         cta: { label: "Check availability", href: "/rooms" },
     },
     {
@@ -435,7 +434,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-24",
-        publishAt: "2027-02-24T09:00:00+05:30",
         cta: { label: "View rooms", href: "/rooms" },
     },
     {
@@ -518,7 +516,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-15",
-        publishAt: "2027-02-15T09:00:00+05:30",
         cta: { label: "See family rooms", href: "/rooms" },
     },
     {
@@ -601,7 +598,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-03-03",
-        publishAt: "2027-03-03T09:00:00+05:30",
         cta: { label: "Book early", href: "/rooms" },
     },
     {
@@ -726,7 +722,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2026-12-11",
-        publishAt: "2026-12-11T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/contact" },
     },
     {
@@ -810,7 +805,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-29",
-        publishAt: "2027-01-29T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -893,7 +887,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2026-12-28",
-        publishAt: "2026-12-28T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/contact" },
     },
     {
@@ -975,7 +968,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2026-12-30",
-        publishAt: "2026-12-30T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/contact" },
     },
     {
@@ -1058,7 +1050,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-18",
-        publishAt: "2027-01-18T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/contact" },
     },
     {
@@ -1140,7 +1131,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-08",
-        publishAt: "2027-01-08T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -1183,7 +1173,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-02-01",
-        publishAt: "2027-02-01T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
     {
@@ -1226,7 +1215,6 @@ export const PLAN_GUIDES: Guide[] = [
             },
         ],
         updated: "2027-01-06",
-        publishAt: "2027-01-06T09:00:00+05:30",
         cta: { label: "Plan your stay", href: "/rooms" },
     },
 ];
