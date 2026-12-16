@@ -10,6 +10,7 @@ export type GuideTopic = "rooms" | "dining" | "wellness" | "wedding" | "events";
 const TOPIC_GUIDES: Record<GuideTopic, string[]> = {
     rooms: [
         "where-to-stay-in-alleppey",
+        "lake-view-hotel-in-alleppey",
         "alleppey-honeymoon-guide",
         "alleppey-family-stay",
         "alleppey-houseboat-vs-resort",
